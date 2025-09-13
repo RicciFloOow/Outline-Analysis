@@ -1,0 +1,177 @@
+#pragma kernel InitEdgeArgBufferKernel
+#pragma kernel DispatchSilhouetteEdges
+#pragma kernel DispatchAllEdges
+
+#pragma multi_compile _ APPLY_BASEWIDTH
+
+#include "UnityCG.cginc"
+
+#define DEPTH_BIAS 0.000001
+
+struct OutlineEdge
+{
+    int SharedTriCount;
+    float EdgeBaseWidth;
+    int V0Index;
+    int V1Index;
+    int V2Index;
+    int V3Index;
+};
+
+uint _MeshEdgeCount;
+uint _VerticesBufferStride;
+uint _VerticesBufferOffset;
+float _OutlineWidth;
+float _OutlineFarDis;
+float _OutlineNearDis;
+
+float4x4 _ObjToWorldMatrix;
+
+ByteAddressBuffer _BakedVerticesBuffer; //use SkinnedMeshRenderer.GetVertexBuffer() to get the buffer
+StructuredBuffer<OutlineEdge> _MeshOutlineDataBuffer;
+
+RWStructuredBuffer<uint> RW_EdgeArgBuffer;
+//note that we should calculate vertices here but not in vs (only need calculate 4 vertex in cs, but need to calculate 6 in vs)
+RWStructuredBuffer<float4> RW_ClipSpaceEdgeVerticesBuffer;
+
+[numthreads(1, 1, 1)]
+void InitEdgeArgBufferKernel(uint3 id : SV_DispatchThreadID)
+{
+    RW_EdgeArgBuffer[0] = 6; //2 triangle pre instance (3 * 2)
+    RW_EdgeArgBuffer[1] = 0; //to draw rect count ----Value that we need to count----
+    RW_EdgeArgBuffer[2] = 0; //start vertex location
+    RW_EdgeArgBuffer[3] = 0; //start instance location
+    RW_EdgeArgBuffer[4] = 0; //default value for glsl
+}
+
+//ref: https://atyuwen.github.io/posts/antialiased-line/
+void AddRectToOutlineSequence(float4 p0, float4 p1, float3 cwp, float baseWidth)
+{
+    if (p0.w > p1.w)
+    {
+        float4 temp = p0;
+        p0 = p1;
+        p1 = temp;
+    }
+    if (p0.w < _ProjectionParams.y)//clamp to frustum
+    {
+        float ratio = (_ProjectionParams.y - p0.w) / (p1.w - p0.w);
+        p0 = lerp(p0, p1, ratio);
+    }
+    float2 a = p0.xy / p0.w; //sspos
+    float2 b = p1.xy / p1.w;
+    //
+    float disFactor = smoothstep(_OutlineFarDis, _OutlineNearDis, length(_WorldSpaceCameraPos - cwp));
+    float2 c = normalize(float2(a.y - b.y, b.x - a.x)) * (_ScreenParams.zw - 1.0) * _OutlineWidth * baseWidth * disFactor;
+    //add bias to avoid Z-fighting (this cannot completely eliminate the problem)
+    float4 v0 = float4(p0.xy + c * p0.w, p0.zw + float2(0, DEPTH_BIAS));
+    float4 v1 = float4(p0.xy - c * p0.w, p0.zw + float2(0, DEPTH_BIAS));
+    float4 v2 = float4(p1.xy + c * p1.w, p1.zw + float2(0, DEPTH_BIAS));
+    float4 v3 = float4(p1.xy - c * p1.w, p1.zw + float2(0, DEPTH_BIAS));
+    //
+    uint instanceID;
+    InterlockedAdd(RW_EdgeArgBuffer[1], 1, instanceID);
+    //
+    RW_ClipSpaceEdgeVerticesBuffer[instanceID * 6] = v0;
+    RW_ClipSpaceEdgeVerticesBuffer[instanceID * 6 + 1] = v2;
+    RW_ClipSpaceEdgeVerticesBuffer[instanceID * 6 + 2] = v1;
+    RW_ClipSpaceEdgeVerticesBuffer[instanceID * 6 + 3] = v1;
+    RW_ClipSpaceEdgeVerticesBuffer[instanceID * 6 + 4] = v2;
+    RW_ClipSpaceEdgeVerticesBuffer[instanceID * 6 + 5] = v3;
+}
+
+float4 ObjToHClip(float3 p)
+{
+    return mul(UNITY_MATRIX_VP, mul(_ObjToWorldMatrix, float4(p, 1)));
+}
+
+float4 ObjToWorld(float3 p)
+{
+    return mul(_ObjToWorldMatrix, float4(p, 1));
+}
+
+float4 WorldToHClip(float4 p)
+{
+    return mul(UNITY_MATRIX_VP, p);
+}
+
+float3 LoadVertexData(uint index)
+{
+    uint byteAddress = index * _VerticesBufferStride + _VerticesBufferOffset;
+    //note that, for newly version of DirectXShaderCompiler, we can load types other than uint directly
+    //ref: https://github.com/microsoft/DirectXShaderCompiler/wiki/ByteAddressBuffer-Load-Store-Additions
+    uint3 uPos = _BakedVerticesBuffer.Load3(byteAddress);
+    return asfloat(uPos);
+}
+
+//TODO: use group shared memory as intermediate buffer to add edges
+[numthreads(64, 1, 1)]
+void DispatchSilhouetteEdges(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= _MeshEdgeCount)
+    {
+        return;
+    }
+    OutlineEdge edge = _MeshOutlineDataBuffer[id.x];
+    //
+    if (edge.SharedTriCount == 1)
+    {
+        //the edge is border of mesh, hence should be outline
+        float3 v1 = LoadVertexData(edge.V1Index);
+        float3 v2 = LoadVertexData(edge.V2Index);
+        float4 p1 = ObjToWorld(v1);
+        float4 p2 = ObjToWorld(v2);
+        //
+        AddRectToOutlineSequence(WorldToHClip(p1), WorldToHClip(p2), 0.5 * (p1 + p2).xyz, edge.EdgeBaseWidth);
+    }
+    else
+    {
+        //
+        float3 v0 = LoadVertexData(edge.V0Index);
+        float3 v1 = LoadVertexData(edge.V1Index);
+        float3 v2 = LoadVertexData(edge.V2Index);
+        float3 v3 = LoadVertexData(edge.V3Index);
+        //
+        float4 p0 = ObjToWorld(v0);
+        float4 p1 = ObjToWorld(v1);
+        float4 p2 = ObjToWorld(v2);
+        float4 p3 = ObjToWorld(v3);
+        //
+        float3 t0 = (p0 + p1 + p2).xyz / 3;
+        float3 t1 = (p1 + p2 + p3).xyz / 3;
+        float3 viewDir0 = normalize(t0 - _WorldSpaceCameraPos);
+        float3 viewDir1 = normalize(t1 - _WorldSpaceCameraPos);
+        //
+        float3 n0 = cross(normalize((p1 - p0).xyz), normalize((p2 - p0).xyz));//normalize for safe
+        float3 n1 = cross(normalize((p3 - p1).xyz), normalize((p2 - p1).xyz));
+        //
+        float c0 = dot(viewDir0, n0);
+        float c1 = dot(viewDir1, n1);
+        if (sign(c0) != sign(c1))//silhouette edge
+        {
+            //need to be outline
+            AddRectToOutlineSequence(WorldToHClip(p1), WorldToHClip(p2), 0.5 * (p1 + p2).xyz, edge.EdgeBaseWidth);
+        }
+    }
+}
+
+[numthreads(64, 1, 1)]
+void DispatchAllEdges(uint3 id : SV_DispatchThreadID)
+{
+    if (id.x >= _MeshEdgeCount)
+    {
+        return;
+    }
+    OutlineEdge edge = _MeshOutlineDataBuffer[id.x];
+    //
+    float3 v1 = LoadVertexData(edge.V1Index);
+    float3 v2 = LoadVertexData(edge.V2Index);
+    float4 p1 = ObjToWorld(v1);
+    float4 p2 = ObjToWorld(v2);
+    //
+#ifdef APPLY_BASEWIDTH    
+    AddRectToOutlineSequence(WorldToHClip(p1), WorldToHClip(p2), 0.5 * (p1 + p2).xyz, edge.EdgeBaseWidth);
+#else 
+    AddRectToOutlineSequence(WorldToHClip(p1), WorldToHClip(p2), 0.5 * (p1 + p2).xyz, 1);
+#endif
+}

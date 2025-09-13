@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5367ae5db040474cbcc8eff747bfa92, type: 3}
+  m_Name: Quad_edges
+  m_EditorClassIdentifier: 
+  Edges:
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 1
+    V1Index: 0
+    V2Index: 3
+    V3Index: 2
+  - SharedTriCount: 1
+    EdgeBaseWidth: 1
+    V0Index: 0
+    V1Index: 3
+    V2Index: 1
+    V3Index: 0
+  - SharedTriCount: 1
+    EdgeBaseWidth: 1
+    V0Index: 3
+    V1Index: 1
+    V2Index: 0
+    V3Index: 3
+  - SharedTriCount: 1
+    EdgeBaseWidth: 1
+    V0Index: 3
+    V1Index: 0
+    V2Index: 2
+    V3Index: 3
+  - SharedTriCount: 1
+    EdgeBaseWidth: 1
+    V0Index: 0
+    V1Index: 2
+    V2Index: 3
+    V3Index: 0

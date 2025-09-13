@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5367ae5db040474cbcc8eff747bfa92, type: 3}
+  m_Name: Cube_edges
+  m_EditorClassIdentifier: 
+  Edges:
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 3
+    V1Index: 0
+    V2Index: 2
+    V3Index: 20
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 0
+    V1Index: 2
+    V2Index: 3
+    V3Index: 5
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 2
+    V1Index: 3
+    V2Index: 0
+    V3Index: 1
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 0
+    V1Index: 3
+    V2Index: 1
+    V3Index: 18
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 3
+    V1Index: 1
+    V2Index: 0
+    V3Index: 12
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 5
+    V1Index: 8
+    V2Index: 4
+    V3Index: 20
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 8
+    V1Index: 4
+    V2Index: 5
+    V3Index: 7
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 4
+    V1Index: 5
+    V2Index: 8
+    V3Index: 9
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 8
+    V1Index: 5
+    V2Index: 9
+    V3Index: 16
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 7
+    V1Index: 10
+    V2Index: 6
+    V3Index: 22
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 10
+    V1Index: 6
+    V2Index: 7
+    V3Index: 14
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 6
+    V1Index: 7
+    V2Index: 10
+    V3Index: 11
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 10
+    V1Index: 7
+    V2Index: 11
+    V3Index: 16
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 14
+    V1Index: 12
+    V2Index: 13
+    V3Index: 22
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 13
+    V1Index: 14
+    V2Index: 12
+    V3Index: 15
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 12
+    V1Index: 14
+    V2Index: 15
+    V3Index: 18
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 17
+    V1Index: 18
+    V2Index: 16
+    V3Index: 19
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 21
+    V1Index: 22
+    V2Index: 20
+    V3Index: 23

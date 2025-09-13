@@ -1,0 +1,73 @@
+#pragma kernel NearestNeighborNormalEdgeDetectKernel
+#pragma kernel SobelFilterEdgeDetectKernel
+
+int2 _InputTexSize;
+float4 _TexSize;
+
+Texture2D<float4> InputTex;
+
+SamplerState sampler_PointClamp;
+SamplerState sampler_LinearClamp;
+
+RWTexture2D<float4> RW_OutputTex;
+RWTexture2D<float2> RW_OutputGradientTex;
+
+groupshared float gsSFCols[100];//10x10
+
+[numthreads(8, 8, 1)]
+void NearestNeighborNormalEdgeDetectKernel (uint3 id : SV_DispatchThreadID)
+{
+    float2 uv = (clamp(id.xy, 0, (uint2)_TexSize.xy) + 0.5) * _TexSize.zw;
+    //note that using 3 times Gather() is a bit faster than 4 times SampleLevel(),
+    //gather order: https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/gather4--sm5---asm-
+    //0, 1   x, y
+    //3, 2   w, z
+    float4 nr = InputTex.GatherRed(sampler_PointClamp, uv);
+    float4 ng = InputTex.GatherGreen(sampler_PointClamp, uv);
+    float4 nb = InputTex.GatherBlue(sampler_PointClamp, uv);
+    //
+    float3 nR = normalize(cross(float3(-0.5, nr.x - nr.z, 0.5), float3(0.5, nr.y - nr.w, 0.5)));
+    float3 nG = normalize(cross(float3(-0.5, ng.x - ng.z, 0.5), float3(0.5, ng.y - ng.w, 0.5)));
+    float3 nB = normalize(cross(float3(-0.5, nb.x - nb.z, 0.5), float3(0.5, nb.y - nb.w, 0.5)));
+    //
+    float a = max(1 - nR.y, max(1 - nG.y, 1 - nB.y));
+    RW_OutputTex[id.xy] = float4(a.xxx, 1);
+}
+
+float GetSobelFilterNeighborCol(uint2 gid, int2 offset)
+{
+    int2 lid = gid + offset + 1;
+    uint lindex = lid.x + lid.y * 10;
+    return gsSFCols[lindex];
+}
+
+//we need to sample 10x10 block's pixels for a 8x8 block's neighbor
+//for (8, 8, 1) thread groups, we might encounter scenarios where certain threads require sampling up to 4 times or more,
+//or sampling schemes with lower L2 cache hit rates are used. 
+//in contrast, we adopt a thread group of (10, 10, 1) configuration, 
+//trading marginal wavefront inefficiency to reduce overheads from sampling (synchronization required for the final thread group) and branch divergence.
+[numthreads(10, 10, 1)]
+void SobelFilterEdgeDetectKernel (uint3 id : SV_GroupID, uint gindex : SV_GroupIndex, uint3 gid : SV_GroupThreadID)
+{
+    int2 coord = clamp(gid.xy + id.xy * 8 - 1, 0, _InputTexSize - 1);
+    int2 oCoord = clamp(gid.xy + id.xy * 8, 0, _InputTexSize - 1);
+    gsSFCols[gindex] = dot(InputTex[coord].xyz, float3(0.222, 0.707, 0.071));
+    GroupMemoryBarrierWithGroupSync();
+    //
+    if (all(gid.xy < 8))
+    {
+        float TLCol = GetSobelFilterNeighborCol(gid.xy, int2(-1, 1));
+        float TCCol = GetSobelFilterNeighborCol(gid.xy, int2(0, 1));
+        float TRCol = GetSobelFilterNeighborCol(gid.xy, int2(1, 1));
+        float MLCol = GetSobelFilterNeighborCol(gid.xy, int2(-1, 0));
+        float MRCol = GetSobelFilterNeighborCol(gid.xy, int2(1, 0));
+        float BLCol = GetSobelFilterNeighborCol(gid.xy, int2(-1, -1));
+        float BCCol = GetSobelFilterNeighborCol(gid.xy, int2(0, -1));
+        float BRCol = GetSobelFilterNeighborCol(gid.xy, int2(1, -1));
+        //
+        float G_x = -TLCol + TRCol - 2 * MLCol + 2 * MRCol - BLCol + BRCol;
+        float G_y = -TLCol - 2 * TCCol - TRCol + BLCol + 2 * BCCol + BRCol;
+        //RW_OutputGradientTex[oCoord] = float2(G_x, G_y);
+        RW_OutputTex[oCoord] = float4(length(float2(G_x, G_y)).xxx, 1);
+    }
+}

@@ -1,0 +1,6927 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5367ae5db040474cbcc8eff747bfa92, type: 3}
+  m_Name: Sphere_edges
+  m_EditorClassIdentifier: 
+  Edges:
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 178
+    V1Index: 177
+    V2Index: 386
+    V3Index: 108
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 177
+    V1Index: 386
+    V2Index: 178
+    V3Index: 8
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 386
+    V1Index: 178
+    V2Index: 177
+    V3Index: 174
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 178
+    V1Index: 174
+    V2Index: 177
+    V3Index: 173
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 177
+    V1Index: 178
+    V2Index: 174
+    V3Index: 175
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 174
+    V1Index: 173
+    V2Index: 177
+    V3Index: 176
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 177
+    V1Index: 174
+    V2Index: 173
+    V3Index: 170
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 177
+    V1Index: 173
+    V2Index: 176
+    V3Index: 48
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 173
+    V1Index: 176
+    V2Index: 177
+    V3Index: 108
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 177
+    V1Index: 176
+    V2Index: 108
+    V3Index: 107
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 176
+    V1Index: 108
+    V2Index: 177
+    V3Index: 109
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 177
+    V1Index: 108
+    V2Index: 109
+    V3Index: 205
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 178
+    V1Index: 109
+    V2Index: 8
+    V3Index: 106
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 109
+    V1Index: 8
+    V2Index: 178
+    V3Index: 100
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 108
+    V1Index: 205
+    V2Index: 109
+    V3Index: 106
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 109
+    V1Index: 108
+    V2Index: 205
+    V3Index: 202
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 174
+    V1Index: 178
+    V2Index: 175
+    V3Index: 100
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 178
+    V1Index: 175
+    V2Index: 174
+    V3Index: 171
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 175
+    V1Index: 178
+    V2Index: 100
+    V3Index: 387
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 178
+    V1Index: 100
+    V2Index: 175
+    V3Index: 99
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 178
+    V1Index: 387
+    V2Index: 100
+    V3Index: 103
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 174
+    V1Index: 170
+    V2Index: 173
+    V3Index: 47
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 173
+    V1Index: 174
+    V2Index: 170
+    V3Index: 171
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 175
+    V1Index: 171
+    V2Index: 174
+    V3Index: 170
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 174
+    V1Index: 175
+    V2Index: 171
+    V3Index: 172
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 174
+    V1Index: 171
+    V2Index: 170
+    V3Index: 26
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 173
+    V1Index: 48
+    V2Index: 176
+    V3Index: 49
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 176
+    V1Index: 173
+    V2Index: 48
+    V3Index: 47
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 173
+    V1Index: 47
+    V2Index: 48
+    V3Index: 243
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 48
+    V1Index: 173
+    V2Index: 47
+    V3Index: 170
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 173
+    V1Index: 170
+    V2Index: 47
+    V3Index: 0
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 170
+    V1Index: 0
+    V2Index: 47
+    V3Index: 242
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 47
+    V1Index: 170
+    V2Index: 0
+    V3Index: 26
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 0
+    V1Index: 170
+    V2Index: 26
+    V3Index: 171
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 170
+    V1Index: 26
+    V2Index: 0
+    V3Index: 493
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 170
+    V1Index: 171
+    V2Index: 26
+    V3Index: 27
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 176
+    V1Index: 48
+    V2Index: 49
+    V3Index: 244
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 48
+    V1Index: 49
+    V2Index: 176
+    V3Index: 107
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 26
+    V1Index: 171
+    V2Index: 27
+    V3Index: 172
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 171
+    V1Index: 27
+    V2Index: 26
+    V3Index: 359
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 176
+    V1Index: 49
+    V2Index: 107
+    V3Index: 17
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 49
+    V1Index: 107
+    V2Index: 176
+    V3Index: 108
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 107
+    V1Index: 49
+    V2Index: 17
+    V3Index: 122
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 49
+    V1Index: 17
+    V2Index: 107
+    V3Index: 199
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 176
+    V1Index: 107
+    V2Index: 108
+    V3Index: 202
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 27
+    V1Index: 171
+    V2Index: 172
+    V3Index: 175
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 171
+    V1Index: 172
+    V2Index: 27
+    V3Index: 28
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 171
+    V1Index: 175
+    V2Index: 172
+    V3Index: 99
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 27
+    V1Index: 172
+    V2Index: 28
+    V3Index: 98
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 172
+    V1Index: 28
+    V2Index: 27
+    V3Index: 362
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 17
+    V1Index: 199
+    V2Index: 107
+    V3Index: 202
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 107
+    V1Index: 17
+    V2Index: 199
+    V3Index: 46
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 199
+    V1Index: 17
+    V2Index: 46
+    V3Index: 257
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 17
+    V1Index: 46
+    V2Index: 199
+    V3Index: 198
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 107
+    V1Index: 202
+    V2Index: 108
+    V3Index: 205
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 108
+    V1Index: 107
+    V2Index: 202
+    V3Index: 199
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 107
+    V1Index: 199
+    V2Index: 202
+    V3Index: 201
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 108
+    V1Index: 202
+    V2Index: 205
+    V3Index: 204
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 172
+    V1Index: 175
+    V2Index: 99
+    V3Index: 100
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 175
+    V1Index: 99
+    V2Index: 172
+    V3Index: 98
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 175
+    V1Index: 100
+    V2Index: 99
+    V3Index: 187
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 28
+    V1Index: 172
+    V2Index: 98
+    V3Index: 99
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 172
+    V1Index: 98
+    V2Index: 28
+    V3Index: 14
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 172
+    V1Index: 99
+    V2Index: 98
+    V3Index: 186
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 28
+    V1Index: 98
+    V2Index: 14
+    V3Index: 185
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 98
+    V1Index: 14
+    V2Index: 28
+    V3Index: 365
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 46
+    V1Index: 198
+    V2Index: 199
+    V3Index: 201
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 199
+    V1Index: 46
+    V2Index: 198
+    V3Index: 45
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 198
+    V1Index: 46
+    V2Index: 45
+    V3Index: 254
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 46
+    V1Index: 45
+    V2Index: 198
+    V3Index: 197
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 199
+    V1Index: 201
+    V2Index: 202
+    V3Index: 204
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 202
+    V1Index: 199
+    V2Index: 201
+    V3Index: 198
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 199
+    V1Index: 198
+    V2Index: 201
+    V3Index: 200
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 14
+    V1Index: 98
+    V2Index: 185
+    V3Index: 186
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 98
+    V1Index: 185
+    V2Index: 14
+    V3Index: 31
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 14
+    V1Index: 185
+    V2Index: 31
+    V3Index: 182
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 185
+    V1Index: 31
+    V2Index: 14
+    V3Index: 158
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 98
+    V1Index: 99
+    V2Index: 186
+    V3Index: 187
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 99
+    V1Index: 186
+    V2Index: 98
+    V3Index: 185
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 98
+    V1Index: 186
+    V2Index: 185
+    V3Index: 183
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 99
+    V1Index: 100
+    V2Index: 187
+    V3Index: 103
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 100
+    V1Index: 187
+    V2Index: 99
+    V3Index: 186
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 99
+    V1Index: 187
+    V2Index: 186
+    V3Index: 184
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 45
+    V1Index: 197
+    V2Index: 198
+    V3Index: 200
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 198
+    V1Index: 45
+    V2Index: 197
+    V3Index: 44
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 197
+    V1Index: 45
+    V2Index: 44
+    V3Index: 251
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 45
+    V1Index: 44
+    V2Index: 197
+    V3Index: 41
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 31
+    V1Index: 185
+    V2Index: 182
+    V3Index: 183
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 185
+    V1Index: 182
+    V2Index: 31
+    V3Index: 30
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 31
+    V1Index: 182
+    V2Index: 30
+    V3Index: 179
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 182
+    V1Index: 30
+    V2Index: 31
+    V3Index: 352
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 187
+    V1Index: 100
+    V2Index: 103
+    V3Index: 388
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 100
+    V1Index: 103
+    V2Index: 187
+    V3Index: 102
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 100
+    V1Index: 388
+    V2Index: 103
+    V3Index: 196
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 187
+    V1Index: 103
+    V2Index: 102
+    V3Index: 195
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 103
+    V1Index: 102
+    V2Index: 187
+    V3Index: 184
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 187
+    V1Index: 102
+    V2Index: 184
+    V3Index: 101
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 102
+    V1Index: 184
+    V2Index: 187
+    V3Index: 186
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 187
+    V1Index: 184
+    V2Index: 186
+    V3Index: 183
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 184
+    V1Index: 102
+    V2Index: 101
+    V3Index: 194
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 102
+    V1Index: 101
+    V2Index: 184
+    V3Index: 181
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 185
+    V1Index: 186
+    V2Index: 183
+    V3Index: 184
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 186
+    V1Index: 183
+    V2Index: 185
+    V3Index: 182
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 186
+    V1Index: 184
+    V2Index: 183
+    V3Index: 181
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 185
+    V1Index: 183
+    V2Index: 182
+    V3Index: 180
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 184
+    V1Index: 101
+    V2Index: 181
+    V3Index: 15
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 101
+    V1Index: 181
+    V2Index: 184
+    V3Index: 183
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 184
+    V1Index: 181
+    V2Index: 183
+    V3Index: 180
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 181
+    V1Index: 101
+    V2Index: 15
+    V3Index: 37
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 101
+    V1Index: 15
+    V2Index: 181
+    V3Index: 34
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 181
+    V1Index: 15
+    V2Index: 34
+    V3Index: 329
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 15
+    V1Index: 34
+    V2Index: 181
+    V3Index: 180
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 183
+    V1Index: 181
+    V2Index: 180
+    V3Index: 34
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 181
+    V1Index: 180
+    V2Index: 183
+    V3Index: 182
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 181
+    V1Index: 34
+    V2Index: 180
+    V3Index: 33
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 183
+    V1Index: 180
+    V2Index: 182
+    V3Index: 179
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 180
+    V1Index: 34
+    V2Index: 33
+    V3Index: 326
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 34
+    V1Index: 33
+    V2Index: 180
+    V3Index: 179
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 182
+    V1Index: 180
+    V2Index: 179
+    V3Index: 33
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 180
+    V1Index: 179
+    V2Index: 182
+    V3Index: 30
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 180
+    V1Index: 33
+    V2Index: 179
+    V3Index: 32
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 182
+    V1Index: 179
+    V2Index: 30
+    V3Index: 29
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 179
+    V1Index: 33
+    V2Index: 32
+    V3Index: 323
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 33
+    V1Index: 32
+    V2Index: 179
+    V3Index: 29
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 30
+    V1Index: 179
+    V2Index: 29
+    V3Index: 32
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 179
+    V1Index: 29
+    V2Index: 30
+    V3Index: 351
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 179
+    V1Index: 32
+    V2Index: 29
+    V3Index: 2
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 29
+    V1Index: 32
+    V2Index: 2
+    V3Index: 92
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 32
+    V1Index: 2
+    V2Index: 29
+    V3Index: 350
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 109
+    V1Index: 106
+    V2Index: 395
+    V3Index: 196
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 395
+    V1Index: 109
+    V2Index: 106
+    V3Index: 205
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 106
+    V1Index: 196
+    V2Index: 394
+    V3Index: 392
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 394
+    V1Index: 106
+    V2Index: 196
+    V3Index: 193
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 106
+    V1Index: 193
+    V2Index: 196
+    V3Index: 192
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 196
+    V1Index: 106
+    V2Index: 193
+    V3Index: 105
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 193
+    V1Index: 106
+    V2Index: 105
+    V3Index: 205
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 106
+    V1Index: 105
+    V2Index: 193
+    V3Index: 190
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 105
+    V1Index: 106
+    V2Index: 205
+    V3Index: 396
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 106
+    V1Index: 205
+    V2Index: 105
+    V3Index: 204
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 105
+    V1Index: 205
+    V2Index: 204
+    V3Index: 202
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 205
+    V1Index: 204
+    V2Index: 105
+    V3Index: 104
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 205
+    V1Index: 202
+    V2Index: 204
+    V3Index: 201
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 202
+    V1Index: 201
+    V2Index: 204
+    V3Index: 203
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 204
+    V1Index: 104
+    V2Index: 105
+    V3Index: 190
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 105
+    V1Index: 204
+    V2Index: 104
+    V3Index: 203
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 201
+    V1Index: 203
+    V2Index: 204
+    V3Index: 104
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 204
+    V1Index: 201
+    V2Index: 203
+    V3Index: 200
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 204
+    V1Index: 203
+    V2Index: 104
+    V3Index: 16
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 105
+    V1Index: 190
+    V2Index: 193
+    V3Index: 189
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 193
+    V1Index: 105
+    V2Index: 190
+    V3Index: 104
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 105
+    V1Index: 104
+    V2Index: 190
+    V3Index: 40
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 203
+    V1Index: 201
+    V2Index: 200
+    V3Index: 198
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 201
+    V1Index: 200
+    V2Index: 203
+    V3Index: 43
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 201
+    V1Index: 198
+    V2Index: 200
+    V3Index: 197
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 198
+    V1Index: 197
+    V2Index: 200
+    V3Index: 42
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 203
+    V1Index: 16
+    V2Index: 104
+    V3Index: 40
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 104
+    V1Index: 203
+    V2Index: 16
+    V3Index: 43
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 16
+    V1Index: 40
+    V2Index: 104
+    V3Index: 190
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 104
+    V1Index: 16
+    V2Index: 40
+    V3Index: 293
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 104
+    V1Index: 40
+    V2Index: 190
+    V3Index: 39
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 16
+    V1Index: 203
+    V2Index: 43
+    V3Index: 200
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 203
+    V1Index: 43
+    V2Index: 16
+    V3Index: 134
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 203
+    V1Index: 200
+    V2Index: 43
+    V3Index: 42
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 43
+    V1Index: 200
+    V2Index: 42
+    V3Index: 197
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 200
+    V1Index: 42
+    V2Index: 43
+    V3Index: 280
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 200
+    V1Index: 197
+    V2Index: 42
+    V3Index: 41
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 42
+    V1Index: 197
+    V2Index: 41
+    V3Index: 44
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 197
+    V1Index: 41
+    V2Index: 42
+    V3Index: 279
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 197
+    V1Index: 44
+    V2Index: 41
+    V3Index: 1
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 41
+    V1Index: 44
+    V2Index: 1
+    V3Index: 74
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 44
+    V1Index: 1
+    V2Index: 41
+    V3Index: 278
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 40
+    V1Index: 39
+    V2Index: 190
+    V3Index: 189
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 190
+    V1Index: 40
+    V2Index: 39
+    V3Index: 290
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 190
+    V1Index: 39
+    V2Index: 189
+    V3Index: 38
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 39
+    V1Index: 189
+    V2Index: 190
+    V3Index: 193
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 39
+    V1Index: 38
+    V2Index: 189
+    V3Index: 188
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 189
+    V1Index: 39
+    V2Index: 38
+    V3Index: 287
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 190
+    V1Index: 189
+    V2Index: 193
+    V3Index: 192
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 189
+    V1Index: 38
+    V2Index: 188
+    V3Index: 3
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 38
+    V1Index: 188
+    V2Index: 189
+    V3Index: 192
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 38
+    V1Index: 3
+    V2Index: 188
+    V3Index: 35
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 188
+    V1Index: 38
+    V2Index: 3
+    V3Index: 86
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 188
+    V1Index: 3
+    V2Index: 35
+    V3Index: 314
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 3
+    V1Index: 35
+    V2Index: 188
+    V3Index: 191
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 193
+    V1Index: 189
+    V2Index: 192
+    V3Index: 188
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 189
+    V1Index: 192
+    V2Index: 193
+    V3Index: 196
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 189
+    V1Index: 188
+    V2Index: 192
+    V3Index: 191
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 193
+    V1Index: 192
+    V2Index: 196
+    V3Index: 195
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 188
+    V1Index: 35
+    V2Index: 191
+    V3Index: 36
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 35
+    V1Index: 191
+    V2Index: 188
+    V3Index: 192
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 188
+    V1Index: 191
+    V2Index: 192
+    V3Index: 195
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 191
+    V1Index: 35
+    V2Index: 36
+    V3Index: 315
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 35
+    V1Index: 36
+    V2Index: 191
+    V3Index: 194
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 196
+    V1Index: 192
+    V2Index: 195
+    V3Index: 191
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 192
+    V1Index: 195
+    V2Index: 196
+    V3Index: 392
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 192
+    V1Index: 191
+    V2Index: 195
+    V3Index: 194
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 191
+    V1Index: 36
+    V2Index: 194
+    V3Index: 37
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 36
+    V1Index: 194
+    V2Index: 191
+    V3Index: 195
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 191
+    V1Index: 194
+    V2Index: 195
+    V3Index: 391
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 194
+    V1Index: 36
+    V2Index: 37
+    V3Index: 316
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 36
+    V1Index: 37
+    V2Index: 194
+    V3Index: 390
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 196
+    V1Index: 195
+    V2Index: 392
+    V3Index: 391
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 195
+    V1Index: 392
+    V2Index: 196
+    V3Index: 393
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 392
+    V1Index: 195
+    V2Index: 391
+    V3Index: 194
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 195
+    V1Index: 194
+    V2Index: 391
+    V3Index: 390
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 391
+    V1Index: 194
+    V2Index: 390
+    V3Index: 37
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 194
+    V1Index: 37
+    V2Index: 390
+    V3Index: 389
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 390
+    V1Index: 37
+    V2Index: 389
+    V3Index: 146
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 9
+    V1Index: 214
+    V2Index: 121
+    V3Index: 213
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 214
+    V1Index: 121
+    V2Index: 9
+    V3Index: 404
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 121
+    V1Index: 9
+    V2Index: 214
+    V3Index: 112
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 214
+    V1Index: 213
+    V2Index: 121
+    V3Index: 120
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 121
+    V1Index: 214
+    V2Index: 213
+    V3Index: 210
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 214
+    V1Index: 210
+    V2Index: 213
+    V3Index: 209
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 213
+    V1Index: 214
+    V2Index: 210
+    V3Index: 211
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 210
+    V1Index: 214
+    V2Index: 211
+    V3Index: 112
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 214
+    V1Index: 211
+    V2Index: 210
+    V3Index: 207
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 211
+    V1Index: 214
+    V2Index: 112
+    V3Index: 397
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 214
+    V1Index: 112
+    V2Index: 211
+    V3Index: 111
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 214
+    V1Index: 397
+    V2Index: 112
+    V3Index: 115
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 121
+    V1Index: 213
+    V2Index: 120
+    V3Index: 212
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 213
+    V1Index: 120
+    V2Index: 121
+    V3Index: 241
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 210
+    V1Index: 209
+    V2Index: 213
+    V3Index: 212
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 213
+    V1Index: 210
+    V2Index: 209
+    V3Index: 206
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 213
+    V1Index: 212
+    V2Index: 120
+    V3Index: 119
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 120
+    V1Index: 213
+    V2Index: 212
+    V3Index: 209
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 213
+    V1Index: 209
+    V2Index: 212
+    V3Index: 72
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 211
+    V1Index: 207
+    V2Index: 210
+    V3Index: 206
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 210
+    V1Index: 211
+    V2Index: 207
+    V3Index: 208
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 210
+    V1Index: 206
+    V2Index: 209
+    V3Index: 71
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 209
+    V1Index: 210
+    V2Index: 206
+    V3Index: 207
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 210
+    V1Index: 207
+    V2Index: 206
+    V3Index: 50
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 209
+    V1Index: 72
+    V2Index: 212
+    V3Index: 73
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 212
+    V1Index: 209
+    V2Index: 72
+    V3Index: 71
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 209
+    V1Index: 71
+    V2Index: 72
+    V3Index: 369
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 72
+    V1Index: 209
+    V2Index: 71
+    V3Index: 206
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 209
+    V1Index: 206
+    V2Index: 71
+    V3Index: 4
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 206
+    V1Index: 4
+    V2Index: 71
+    V3Index: 368
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 71
+    V1Index: 206
+    V2Index: 4
+    V3Index: 50
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 4
+    V1Index: 206
+    V2Index: 50
+    V3Index: 207
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 206
+    V1Index: 50
+    V2Index: 4
+    V3Index: 80
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 206
+    V1Index: 207
+    V2Index: 50
+    V3Index: 51
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 212
+    V1Index: 72
+    V2Index: 73
+    V3Index: 370
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 72
+    V1Index: 73
+    V2Index: 212
+    V3Index: 119
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 50
+    V1Index: 207
+    V2Index: 51
+    V3Index: 208
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 207
+    V1Index: 51
+    V2Index: 50
+    V3Index: 269
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 212
+    V1Index: 73
+    V2Index: 119
+    V3Index: 21
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 73
+    V1Index: 119
+    V2Index: 212
+    V3Index: 120
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 212
+    V1Index: 119
+    V2Index: 120
+    V3Index: 238
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 119
+    V1Index: 73
+    V2Index: 21
+    V3Index: 164
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 73
+    V1Index: 21
+    V2Index: 119
+    V3Index: 235
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 51
+    V1Index: 207
+    V2Index: 208
+    V3Index: 211
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 207
+    V1Index: 208
+    V2Index: 51
+    V3Index: 52
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 207
+    V1Index: 211
+    V2Index: 208
+    V3Index: 111
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 51
+    V1Index: 208
+    V2Index: 52
+    V3Index: 110
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 208
+    V1Index: 52
+    V2Index: 51
+    V3Index: 272
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 21
+    V1Index: 235
+    V2Index: 119
+    V3Index: 238
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 119
+    V1Index: 21
+    V2Index: 235
+    V3Index: 70
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 235
+    V1Index: 21
+    V2Index: 70
+    V3Index: 383
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 21
+    V1Index: 70
+    V2Index: 235
+    V3Index: 234
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 119
+    V1Index: 238
+    V2Index: 120
+    V3Index: 241
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 120
+    V1Index: 119
+    V2Index: 238
+    V3Index: 235
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 119
+    V1Index: 235
+    V2Index: 238
+    V3Index: 237
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 208
+    V1Index: 211
+    V2Index: 111
+    V3Index: 112
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 211
+    V1Index: 111
+    V2Index: 208
+    V3Index: 110
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 211
+    V1Index: 112
+    V2Index: 111
+    V3Index: 223
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 52
+    V1Index: 208
+    V2Index: 110
+    V3Index: 111
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 208
+    V1Index: 110
+    V2Index: 52
+    V3Index: 18
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 208
+    V1Index: 111
+    V2Index: 110
+    V3Index: 222
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 52
+    V1Index: 110
+    V2Index: 18
+    V3Index: 221
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 110
+    V1Index: 18
+    V2Index: 52
+    V3Index: 275
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 70
+    V1Index: 234
+    V2Index: 235
+    V3Index: 237
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 235
+    V1Index: 70
+    V2Index: 234
+    V3Index: 69
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 234
+    V1Index: 70
+    V2Index: 69
+    V3Index: 380
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 70
+    V1Index: 69
+    V2Index: 234
+    V3Index: 233
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 18
+    V1Index: 110
+    V2Index: 221
+    V3Index: 222
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 110
+    V1Index: 221
+    V2Index: 18
+    V3Index: 55
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 18
+    V1Index: 221
+    V2Index: 55
+    V3Index: 218
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 221
+    V1Index: 55
+    V2Index: 18
+    V3Index: 128
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 110
+    V1Index: 111
+    V2Index: 222
+    V3Index: 223
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 111
+    V1Index: 222
+    V2Index: 110
+    V3Index: 221
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 110
+    V1Index: 222
+    V2Index: 221
+    V3Index: 219
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 111
+    V1Index: 112
+    V2Index: 223
+    V3Index: 115
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 112
+    V1Index: 223
+    V2Index: 111
+    V3Index: 222
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 111
+    V1Index: 223
+    V2Index: 222
+    V3Index: 220
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 55
+    V1Index: 221
+    V2Index: 218
+    V3Index: 219
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 221
+    V1Index: 218
+    V2Index: 55
+    V3Index: 54
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 55
+    V1Index: 218
+    V2Index: 54
+    V3Index: 215
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 218
+    V1Index: 54
+    V2Index: 55
+    V3Index: 262
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 221
+    V1Index: 222
+    V2Index: 219
+    V3Index: 220
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 222
+    V1Index: 219
+    V2Index: 221
+    V3Index: 218
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 221
+    V1Index: 219
+    V2Index: 218
+    V3Index: 216
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 54
+    V1Index: 218
+    V2Index: 215
+    V3Index: 216
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 218
+    V1Index: 215
+    V2Index: 54
+    V3Index: 53
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 54
+    V1Index: 215
+    V2Index: 53
+    V3Index: 56
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 215
+    V1Index: 53
+    V2Index: 54
+    V3Index: 261
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 53
+    V1Index: 215
+    V2Index: 56
+    V3Index: 57
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 215
+    V1Index: 56
+    V2Index: 53
+    V3Index: 5
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 53
+    V1Index: 56
+    V2Index: 5
+    V3Index: 443
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 56
+    V1Index: 5
+    V2Index: 53
+    V3Index: 260
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 56
+    V1Index: 215
+    V2Index: 57
+    V3Index: 216
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 215
+    V1Index: 57
+    V2Index: 56
+    V3Index: 305
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 215
+    V1Index: 218
+    V2Index: 216
+    V3Index: 219
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 218
+    V1Index: 216
+    V2Index: 215
+    V3Index: 57
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 215
+    V1Index: 216
+    V2Index: 57
+    V3Index: 58
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 218
+    V1Index: 219
+    V2Index: 216
+    V3Index: 217
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 57
+    V1Index: 216
+    V2Index: 58
+    V3Index: 217
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 216
+    V1Index: 58
+    V2Index: 57
+    V3Index: 308
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 58
+    V1Index: 216
+    V2Index: 217
+    V3Index: 219
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 216
+    V1Index: 217
+    V2Index: 58
+    V3Index: 19
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 216
+    V1Index: 219
+    V2Index: 217
+    V3Index: 220
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 58
+    V1Index: 217
+    V2Index: 19
+    V3Index: 113
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 217
+    V1Index: 19
+    V2Index: 58
+    V3Index: 311
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 219
+    V1Index: 222
+    V2Index: 220
+    V3Index: 223
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 222
+    V1Index: 220
+    V2Index: 219
+    V3Index: 217
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 219
+    V1Index: 220
+    V2Index: 217
+    V3Index: 113
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 222
+    V1Index: 223
+    V2Index: 220
+    V3Index: 114
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 19
+    V1Index: 217
+    V2Index: 113
+    V3Index: 220
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 217
+    V1Index: 113
+    V2Index: 19
+    V3Index: 61
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 217
+    V1Index: 220
+    V2Index: 113
+    V3Index: 114
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 113
+    V1Index: 61
+    V2Index: 19
+    V3Index: 140
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 19
+    V1Index: 113
+    V2Index: 61
+    V3Index: 230
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 220
+    V1Index: 223
+    V2Index: 114
+    V3Index: 115
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 223
+    V1Index: 114
+    V2Index: 220
+    V3Index: 113
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 220
+    V1Index: 114
+    V2Index: 113
+    V3Index: 230
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 61
+    V1Index: 113
+    V2Index: 230
+    V3Index: 114
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 113
+    V1Index: 230
+    V2Index: 61
+    V3Index: 60
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 113
+    V1Index: 114
+    V2Index: 230
+    V3Index: 231
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 230
+    V1Index: 60
+    V2Index: 61
+    V3Index: 298
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 61
+    V1Index: 230
+    V2Index: 60
+    V3Index: 227
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 114
+    V1Index: 223
+    V2Index: 115
+    V3Index: 112
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 223
+    V1Index: 115
+    V2Index: 114
+    V3Index: 231
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 223
+    V1Index: 112
+    V2Index: 115
+    V3Index: 398
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 112
+    V1Index: 398
+    V2Index: 115
+    V3Index: 232
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 60
+    V1Index: 230
+    V2Index: 227
+    V3Index: 231
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 230
+    V1Index: 227
+    V2Index: 60
+    V3Index: 59
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 227
+    V1Index: 59
+    V2Index: 60
+    V3Index: 297
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 60
+    V1Index: 227
+    V2Index: 59
+    V3Index: 224
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 230
+    V1Index: 114
+    V2Index: 231
+    V3Index: 115
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 114
+    V1Index: 231
+    V2Index: 230
+    V3Index: 227
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 114
+    V1Index: 115
+    V2Index: 231
+    V3Index: 232
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 230
+    V1Index: 231
+    V2Index: 227
+    V3Index: 228
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 59
+    V1Index: 227
+    V2Index: 224
+    V3Index: 228
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 227
+    V1Index: 224
+    V2Index: 59
+    V3Index: 7
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 224
+    V1Index: 7
+    V2Index: 59
+    V3Index: 296
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 59
+    V1Index: 224
+    V2Index: 7
+    V3Index: 62
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 7
+    V1Index: 224
+    V2Index: 62
+    V3Index: 225
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 224
+    V1Index: 62
+    V2Index: 7
+    V3Index: 473
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 231
+    V1Index: 115
+    V2Index: 232
+    V3Index: 399
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 115
+    V1Index: 232
+    V2Index: 231
+    V3Index: 228
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 115
+    V1Index: 399
+    V2Index: 232
+    V3Index: 118
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 227
+    V1Index: 231
+    V2Index: 228
+    V3Index: 232
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 231
+    V1Index: 228
+    V2Index: 227
+    V3Index: 224
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 227
+    V1Index: 228
+    V2Index: 224
+    V3Index: 225
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 231
+    V1Index: 232
+    V2Index: 228
+    V3Index: 229
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 62
+    V1Index: 224
+    V2Index: 225
+    V3Index: 228
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 224
+    V1Index: 225
+    V2Index: 62
+    V3Index: 63
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 224
+    V1Index: 228
+    V2Index: 225
+    V3Index: 229
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 62
+    V1Index: 225
+    V2Index: 63
+    V3Index: 226
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 225
+    V1Index: 63
+    V2Index: 62
+    V3Index: 341
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 228
+    V1Index: 232
+    V2Index: 229
+    V3Index: 118
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 232
+    V1Index: 229
+    V2Index: 228
+    V3Index: 225
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 228
+    V1Index: 229
+    V2Index: 225
+    V3Index: 226
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 63
+    V1Index: 225
+    V2Index: 226
+    V3Index: 229
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 225
+    V1Index: 226
+    V2Index: 63
+    V3Index: 64
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 225
+    V1Index: 229
+    V2Index: 226
+    V3Index: 117
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 63
+    V1Index: 226
+    V2Index: 64
+    V3Index: 116
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 226
+    V1Index: 64
+    V2Index: 63
+    V3Index: 344
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 229
+    V1Index: 232
+    V2Index: 118
+    V3Index: 400
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 232
+    V1Index: 118
+    V2Index: 229
+    V3Index: 117
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 232
+    V1Index: 400
+    V2Index: 118
+    V3Index: 121
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 229
+    V1Index: 118
+    V2Index: 117
+    V3Index: 241
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 118
+    V1Index: 117
+    V2Index: 229
+    V3Index: 226
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 229
+    V1Index: 117
+    V2Index: 226
+    V3Index: 116
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 226
+    V1Index: 117
+    V2Index: 116
+    V3Index: 240
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 117
+    V1Index: 116
+    V2Index: 226
+    V3Index: 64
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 226
+    V1Index: 116
+    V2Index: 64
+    V3Index: 20
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 64
+    V1Index: 116
+    V2Index: 20
+    V3Index: 239
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 116
+    V1Index: 20
+    V2Index: 64
+    V3Index: 347
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 6
+    V1Index: 65
+    V2Index: 68
+    V3Index: 233
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 65
+    V1Index: 68
+    V2Index: 6
+    V3Index: 509
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 68
+    V1Index: 6
+    V2Index: 65
+    V3Index: 332
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 68
+    V1Index: 65
+    V2Index: 233
+    V3Index: 66
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 65
+    V1Index: 233
+    V2Index: 68
+    V3Index: 69
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 68
+    V1Index: 233
+    V2Index: 69
+    V3Index: 234
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 233
+    V1Index: 69
+    V2Index: 68
+    V3Index: 377
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 65
+    V1Index: 66
+    V2Index: 233
+    V3Index: 236
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 233
+    V1Index: 65
+    V2Index: 66
+    V3Index: 333
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 69
+    V1Index: 233
+    V2Index: 234
+    V3Index: 236
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 233
+    V1Index: 66
+    V2Index: 236
+    V3Index: 67
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 66
+    V1Index: 236
+    V2Index: 233
+    V3Index: 234
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 233
+    V1Index: 236
+    V2Index: 234
+    V3Index: 237
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 66
+    V1Index: 67
+    V2Index: 236
+    V3Index: 239
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 236
+    V1Index: 66
+    V2Index: 67
+    V3Index: 334
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 234
+    V1Index: 236
+    V2Index: 237
+    V3Index: 239
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 236
+    V1Index: 237
+    V2Index: 234
+    V3Index: 235
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 234
+    V1Index: 237
+    V2Index: 235
+    V3Index: 238
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 235
+    V1Index: 237
+    V2Index: 238
+    V3Index: 240
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 236
+    V1Index: 67
+    V2Index: 239
+    V3Index: 401
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 67
+    V1Index: 239
+    V2Index: 236
+    V3Index: 237
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 236
+    V1Index: 239
+    V2Index: 237
+    V3Index: 240
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 67
+    V1Index: 401
+    V2Index: 239
+    V3Index: 402
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 239
+    V1Index: 67
+    V2Index: 401
+    V3Index: 152
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 401
+    V1Index: 402
+    V2Index: 239
+    V3Index: 240
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 237
+    V1Index: 239
+    V2Index: 240
+    V3Index: 402
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 239
+    V1Index: 240
+    V2Index: 237
+    V3Index: 238
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 239
+    V1Index: 402
+    V2Index: 240
+    V3Index: 403
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 237
+    V1Index: 240
+    V2Index: 238
+    V3Index: 241
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 402
+    V1Index: 403
+    V2Index: 240
+    V3Index: 241
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 238
+    V1Index: 240
+    V2Index: 241
+    V3Index: 403
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 240
+    V1Index: 241
+    V2Index: 238
+    V3Index: 120
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 240
+    V1Index: 403
+    V2Index: 241
+    V3Index: 404
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 238
+    V1Index: 241
+    V2Index: 120
+    V3Index: 121
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 403
+    V1Index: 404
+    V2Index: 241
+    V3Index: 121
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 120
+    V1Index: 241
+    V2Index: 121
+    V3Index: 404
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 241
+    V1Index: 404
+    V2Index: 121
+    V3Index: 405
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 412
+    V1Index: 411
+    V2Index: 74
+    V3Index: 251
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 411
+    V1Index: 74
+    V2Index: 412
+    V3Index: 278
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 74
+    V1Index: 411
+    V2Index: 251
+    V3Index: 413
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 411
+    V1Index: 251
+    V2Index: 74
+    V3Index: 75
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 411
+    V1Index: 413
+    V2Index: 251
+    V3Index: 254
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 74
+    V1Index: 251
+    V2Index: 75
+    V3Index: 252
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 251
+    V1Index: 75
+    V2Index: 74
+    V3Index: 281
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 251
+    V1Index: 413
+    V2Index: 254
+    V3Index: 414
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 413
+    V1Index: 254
+    V2Index: 251
+    V3Index: 252
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 413
+    V1Index: 414
+    V2Index: 254
+    V3Index: 257
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 75
+    V1Index: 251
+    V2Index: 252
+    V3Index: 254
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 251
+    V1Index: 252
+    V2Index: 75
+    V3Index: 76
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 251
+    V1Index: 254
+    V2Index: 252
+    V3Index: 255
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 75
+    V1Index: 252
+    V2Index: 76
+    V3Index: 253
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 252
+    V1Index: 76
+    V2Index: 75
+    V3Index: 284
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 254
+    V1Index: 414
+    V2Index: 257
+    V3Index: 410
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 414
+    V1Index: 257
+    V2Index: 254
+    V3Index: 255
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 414
+    V1Index: 410
+    V2Index: 257
+    V3Index: 122
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 76
+    V1Index: 252
+    V2Index: 253
+    V3Index: 255
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 252
+    V1Index: 253
+    V2Index: 76
+    V3Index: 22
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 76
+    V1Index: 253
+    V2Index: 22
+    V3Index: 125
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 253
+    V1Index: 22
+    V2Index: 76
+    V3Index: 143
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 252
+    V1Index: 254
+    V2Index: 255
+    V3Index: 257
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 254
+    V1Index: 255
+    V2Index: 252
+    V3Index: 253
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 254
+    V1Index: 257
+    V2Index: 255
+    V3Index: 258
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 252
+    V1Index: 255
+    V2Index: 253
+    V3Index: 256
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 257
+    V1Index: 410
+    V2Index: 122
+    V3Index: 409
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 410
+    V1Index: 122
+    V2Index: 257
+    V3Index: 258
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 410
+    V1Index: 409
+    V2Index: 122
+    V3Index: 244
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 22
+    V1Index: 253
+    V2Index: 125
+    V3Index: 256
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 253
+    V1Index: 125
+    V2Index: 22
+    V3Index: 79
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 125
+    V1Index: 79
+    V2Index: 22
+    V3Index: 307
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 22
+    V1Index: 125
+    V2Index: 79
+    V3Index: 266
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 253
+    V1Index: 255
+    V2Index: 256
+    V3Index: 258
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 255
+    V1Index: 256
+    V2Index: 253
+    V3Index: 125
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 253
+    V1Index: 256
+    V2Index: 125
+    V3Index: 126
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 255
+    V1Index: 257
+    V2Index: 258
+    V3Index: 122
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 257
+    V1Index: 258
+    V2Index: 255
+    V3Index: 256
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 257
+    V1Index: 122
+    V2Index: 258
+    V3Index: 123
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 255
+    V1Index: 258
+    V2Index: 256
+    V3Index: 259
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 122
+    V1Index: 409
+    V2Index: 244
+    V3Index: 408
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 409
+    V1Index: 244
+    V2Index: 122
+    V3Index: 123
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 409
+    V1Index: 408
+    V2Index: 244
+    V3Index: 243
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 79
+    V1Index: 125
+    V2Index: 266
+    V3Index: 126
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 125
+    V1Index: 266
+    V2Index: 79
+    V3Index: 78
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 266
+    V1Index: 78
+    V2Index: 79
+    V3Index: 306
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 79
+    V1Index: 266
+    V2Index: 78
+    V3Index: 263
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 258
+    V1Index: 122
+    V2Index: 123
+    V3Index: 244
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 122
+    V1Index: 123
+    V2Index: 258
+    V3Index: 259
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 122
+    V1Index: 244
+    V2Index: 123
+    V3Index: 247
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 125
+    V1Index: 256
+    V2Index: 126
+    V3Index: 259
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 256
+    V1Index: 126
+    V2Index: 125
+    V3Index: 266
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 125
+    V1Index: 126
+    V2Index: 266
+    V3Index: 267
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 256
+    V1Index: 258
+    V2Index: 259
+    V3Index: 123
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 258
+    V1Index: 259
+    V2Index: 256
+    V3Index: 126
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 258
+    V1Index: 123
+    V2Index: 259
+    V3Index: 124
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 256
+    V1Index: 259
+    V2Index: 126
+    V3Index: 127
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 244
+    V1Index: 408
+    V2Index: 243
+    V3Index: 407
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 408
+    V1Index: 243
+    V2Index: 244
+    V3Index: 247
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 408
+    V1Index: 407
+    V2Index: 243
+    V3Index: 242
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 78
+    V1Index: 266
+    V2Index: 263
+    V3Index: 267
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 266
+    V1Index: 263
+    V2Index: 78
+    V3Index: 77
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 263
+    V1Index: 77
+    V2Index: 78
+    V3Index: 305
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 78
+    V1Index: 263
+    V2Index: 77
+    V3Index: 260
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 123
+    V1Index: 244
+    V2Index: 247
+    V3Index: 243
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 244
+    V1Index: 247
+    V2Index: 123
+    V3Index: 124
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 244
+    V1Index: 243
+    V2Index: 247
+    V3Index: 246
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 259
+    V1Index: 123
+    V2Index: 124
+    V3Index: 247
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 123
+    V1Index: 124
+    V2Index: 259
+    V3Index: 127
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 123
+    V1Index: 247
+    V2Index: 124
+    V3Index: 250
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 126
+    V1Index: 259
+    V2Index: 127
+    V3Index: 124
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 259
+    V1Index: 127
+    V2Index: 126
+    V3Index: 267
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 259
+    V1Index: 124
+    V2Index: 127
+    V3Index: 10
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 266
+    V1Index: 126
+    V2Index: 267
+    V3Index: 127
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 126
+    V1Index: 267
+    V2Index: 266
+    V3Index: 263
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 266
+    V1Index: 267
+    V2Index: 263
+    V3Index: 264
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 126
+    V1Index: 127
+    V2Index: 267
+    V3Index: 268
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 243
+    V1Index: 407
+    V2Index: 242
+    V3Index: 406
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 407
+    V1Index: 242
+    V2Index: 243
+    V3Index: 246
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 407
+    V1Index: 406
+    V2Index: 242
+    V3Index: 83
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 242
+    V1Index: 406
+    V2Index: 83
+    V3Index: 492
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 406
+    V1Index: 83
+    V2Index: 242
+    V3Index: 245
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 247
+    V1Index: 243
+    V2Index: 246
+    V3Index: 242
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 243
+    V1Index: 246
+    V2Index: 247
+    V3Index: 250
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 243
+    V1Index: 242
+    V2Index: 246
+    V3Index: 245
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 242
+    V1Index: 83
+    V2Index: 245
+    V3Index: 84
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 83
+    V1Index: 245
+    V2Index: 242
+    V3Index: 246
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 242
+    V1Index: 245
+    V2Index: 246
+    V3Index: 249
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 245
+    V1Index: 83
+    V2Index: 84
+    V3Index: 359
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 83
+    V1Index: 84
+    V2Index: 245
+    V3Index: 248
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 124
+    V1Index: 247
+    V2Index: 250
+    V3Index: 246
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 247
+    V1Index: 250
+    V2Index: 124
+    V3Index: 10
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 247
+    V1Index: 246
+    V2Index: 250
+    V3Index: 249
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 127
+    V1Index: 124
+    V2Index: 10
+    V3Index: 250
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 124
+    V1Index: 10
+    V2Index: 127
+    V3Index: 268
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 124
+    V1Index: 250
+    V2Index: 10
+    V3Index: 133
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 267
+    V1Index: 127
+    V2Index: 268
+    V3Index: 10
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 127
+    V1Index: 268
+    V2Index: 267
+    V3Index: 264
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 127
+    V1Index: 10
+    V2Index: 268
+    V3Index: 130
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 245
+    V1Index: 84
+    V2Index: 248
+    V3Index: 85
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 84
+    V1Index: 248
+    V2Index: 245
+    V3Index: 249
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 248
+    V1Index: 84
+    V2Index: 85
+    V3Index: 360
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 84
+    V1Index: 85
+    V2Index: 248
+    V3Index: 131
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 246
+    V1Index: 245
+    V2Index: 249
+    V3Index: 248
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 245
+    V1Index: 249
+    V2Index: 246
+    V3Index: 250
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 246
+    V1Index: 249
+    V2Index: 250
+    V3Index: 133
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 245
+    V1Index: 248
+    V2Index: 249
+    V3Index: 132
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 10
+    V1Index: 250
+    V2Index: 133
+    V3Index: 249
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 250
+    V1Index: 133
+    V2Index: 10
+    V3Index: 130
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 250
+    V1Index: 249
+    V2Index: 133
+    V3Index: 132
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 248
+    V1Index: 85
+    V2Index: 131
+    V3Index: 23
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 85
+    V1Index: 131
+    V2Index: 248
+    V3Index: 132
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 131
+    V1Index: 85
+    V2Index: 23
+    V3Index: 361
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 85
+    V1Index: 23
+    V2Index: 131
+    V3Index: 271
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 249
+    V1Index: 248
+    V2Index: 132
+    V3Index: 131
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 248
+    V1Index: 132
+    V2Index: 249
+    V3Index: 133
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 249
+    V1Index: 132
+    V2Index: 133
+    V3Index: 277
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 248
+    V1Index: 131
+    V2Index: 132
+    V3Index: 274
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 133
+    V1Index: 130
+    V2Index: 10
+    V3Index: 268
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 10
+    V1Index: 133
+    V2Index: 130
+    V3Index: 277
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 10
+    V1Index: 130
+    V2Index: 268
+    V3Index: 265
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 268
+    V1Index: 264
+    V2Index: 267
+    V3Index: 263
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 267
+    V1Index: 268
+    V2Index: 264
+    V3Index: 265
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 267
+    V1Index: 264
+    V2Index: 263
+    V3Index: 260
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 23
+    V1Index: 271
+    V2Index: 131
+    V3Index: 274
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 131
+    V1Index: 23
+    V2Index: 271
+    V3Index: 82
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 271
+    V1Index: 23
+    V2Index: 82
+    V3Index: 161
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 23
+    V1Index: 82
+    V2Index: 271
+    V3Index: 270
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 131
+    V1Index: 274
+    V2Index: 132
+    V3Index: 277
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 132
+    V1Index: 131
+    V2Index: 274
+    V3Index: 271
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 131
+    V1Index: 271
+    V2Index: 274
+    V3Index: 273
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 132
+    V1Index: 277
+    V2Index: 133
+    V3Index: 130
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 133
+    V1Index: 132
+    V2Index: 277
+    V3Index: 274
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 133
+    V1Index: 277
+    V2Index: 130
+    V3Index: 129
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 132
+    V1Index: 274
+    V2Index: 277
+    V3Index: 276
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 130
+    V1Index: 265
+    V2Index: 268
+    V3Index: 264
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 268
+    V1Index: 130
+    V2Index: 265
+    V3Index: 129
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 268
+    V1Index: 265
+    V2Index: 264
+    V3Index: 261
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 264
+    V1Index: 260
+    V2Index: 263
+    V3Index: 77
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 263
+    V1Index: 264
+    V2Index: 260
+    V3Index: 261
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 263
+    V1Index: 260
+    V2Index: 77
+    V3Index: 415
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 260
+    V1Index: 415
+    V2Index: 77
+    V3Index: 442
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 77
+    V1Index: 260
+    V2Index: 415
+    V3Index: 416
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 415
+    V1Index: 260
+    V2Index: 416
+    V3Index: 261
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 260
+    V1Index: 264
+    V2Index: 261
+    V3Index: 265
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 264
+    V1Index: 261
+    V2Index: 260
+    V3Index: 416
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 260
+    V1Index: 261
+    V2Index: 416
+    V3Index: 417
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 264
+    V1Index: 265
+    V2Index: 261
+    V3Index: 262
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 416
+    V1Index: 261
+    V2Index: 417
+    V3Index: 262
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 417
+    V1Index: 261
+    V2Index: 262
+    V3Index: 265
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 261
+    V1Index: 262
+    V2Index: 417
+    V3Index: 418
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 261
+    V1Index: 265
+    V2Index: 262
+    V3Index: 129
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 417
+    V1Index: 262
+    V2Index: 418
+    V3Index: 128
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 265
+    V1Index: 130
+    V2Index: 129
+    V3Index: 277
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 130
+    V1Index: 129
+    V2Index: 265
+    V3Index: 262
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 265
+    V1Index: 129
+    V2Index: 262
+    V3Index: 128
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 130
+    V1Index: 277
+    V2Index: 129
+    V3Index: 276
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 418
+    V1Index: 262
+    V2Index: 128
+    V3Index: 129
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 262
+    V1Index: 128
+    V2Index: 418
+    V3Index: 419
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 262
+    V1Index: 129
+    V2Index: 128
+    V3Index: 276
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 418
+    V1Index: 128
+    V2Index: 419
+    V3Index: 275
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 129
+    V1Index: 277
+    V2Index: 276
+    V3Index: 274
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 277
+    V1Index: 276
+    V2Index: 129
+    V3Index: 128
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 129
+    V1Index: 276
+    V2Index: 128
+    V3Index: 275
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 277
+    V1Index: 274
+    V2Index: 276
+    V3Index: 273
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 419
+    V1Index: 128
+    V2Index: 275
+    V3Index: 276
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 128
+    V1Index: 275
+    V2Index: 419
+    V3Index: 423
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 128
+    V1Index: 276
+    V2Index: 275
+    V3Index: 273
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 419
+    V1Index: 275
+    V2Index: 423
+    V3Index: 272
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 276
+    V1Index: 274
+    V2Index: 273
+    V3Index: 271
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 274
+    V1Index: 273
+    V2Index: 276
+    V3Index: 275
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 276
+    V1Index: 273
+    V2Index: 275
+    V3Index: 272
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 274
+    V1Index: 271
+    V2Index: 273
+    V3Index: 270
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 423
+    V1Index: 275
+    V2Index: 272
+    V3Index: 273
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 275
+    V1Index: 272
+    V2Index: 423
+    V3Index: 422
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 275
+    V1Index: 273
+    V2Index: 272
+    V3Index: 270
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 423
+    V1Index: 272
+    V2Index: 422
+    V3Index: 269
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 273
+    V1Index: 271
+    V2Index: 270
+    V3Index: 82
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 271
+    V1Index: 270
+    V2Index: 273
+    V3Index: 272
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 273
+    V1Index: 270
+    V2Index: 272
+    V3Index: 269
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 271
+    V1Index: 82
+    V2Index: 270
+    V3Index: 81
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 270
+    V1Index: 82
+    V2Index: 81
+    V3Index: 374
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 82
+    V1Index: 81
+    V2Index: 270
+    V3Index: 269
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 422
+    V1Index: 272
+    V2Index: 269
+    V3Index: 270
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 272
+    V1Index: 269
+    V2Index: 422
+    V3Index: 420
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 272
+    V1Index: 270
+    V2Index: 269
+    V3Index: 81
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 270
+    V1Index: 81
+    V2Index: 269
+    V3Index: 80
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 422
+    V1Index: 269
+    V2Index: 420
+    V3Index: 80
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 269
+    V1Index: 81
+    V2Index: 80
+    V3Index: 371
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 81
+    V1Index: 80
+    V2Index: 269
+    V3Index: 420
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 269
+    V1Index: 80
+    V2Index: 420
+    V3Index: 421
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 420
+    V1Index: 80
+    V2Index: 421
+    V3Index: 368
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 434
+    V1Index: 433
+    V2Index: 86
+    V3Index: 287
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 433
+    V1Index: 86
+    V2Index: 434
+    V3Index: 314
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 86
+    V1Index: 433
+    V2Index: 287
+    V3Index: 435
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 433
+    V1Index: 287
+    V2Index: 86
+    V3Index: 87
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 433
+    V1Index: 435
+    V2Index: 287
+    V3Index: 290
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 86
+    V1Index: 287
+    V2Index: 87
+    V3Index: 288
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 287
+    V1Index: 87
+    V2Index: 86
+    V3Index: 317
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 287
+    V1Index: 435
+    V2Index: 290
+    V3Index: 436
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 435
+    V1Index: 290
+    V2Index: 287
+    V3Index: 288
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 435
+    V1Index: 436
+    V2Index: 290
+    V3Index: 293
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 87
+    V1Index: 287
+    V2Index: 288
+    V3Index: 290
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 287
+    V1Index: 288
+    V2Index: 87
+    V3Index: 88
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 287
+    V1Index: 290
+    V2Index: 288
+    V3Index: 291
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 87
+    V1Index: 288
+    V2Index: 88
+    V3Index: 289
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 288
+    V1Index: 88
+    V2Index: 87
+    V3Index: 320
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 290
+    V1Index: 436
+    V2Index: 293
+    V3Index: 429
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 436
+    V1Index: 293
+    V2Index: 290
+    V3Index: 291
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 436
+    V1Index: 429
+    V2Index: 293
+    V3Index: 134
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 88
+    V1Index: 288
+    V2Index: 289
+    V3Index: 291
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 288
+    V1Index: 289
+    V2Index: 88
+    V3Index: 24
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 88
+    V1Index: 289
+    V2Index: 24
+    V3Index: 137
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 289
+    V1Index: 24
+    V2Index: 88
+    V3Index: 155
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 288
+    V1Index: 290
+    V2Index: 291
+    V3Index: 293
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 290
+    V1Index: 291
+    V2Index: 288
+    V3Index: 289
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 290
+    V1Index: 293
+    V2Index: 291
+    V3Index: 294
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 288
+    V1Index: 291
+    V2Index: 289
+    V3Index: 292
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 293
+    V1Index: 429
+    V2Index: 134
+    V3Index: 428
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 429
+    V1Index: 134
+    V2Index: 293
+    V3Index: 294
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 429
+    V1Index: 428
+    V2Index: 134
+    V3Index: 280
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 24
+    V1Index: 289
+    V2Index: 137
+    V3Index: 292
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 289
+    V1Index: 137
+    V2Index: 24
+    V3Index: 91
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 137
+    V1Index: 91
+    V2Index: 24
+    V3Index: 343
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 24
+    V1Index: 137
+    V2Index: 91
+    V3Index: 302
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 289
+    V1Index: 291
+    V2Index: 292
+    V3Index: 294
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 291
+    V1Index: 292
+    V2Index: 289
+    V3Index: 137
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 289
+    V1Index: 292
+    V2Index: 137
+    V3Index: 138
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 291
+    V1Index: 293
+    V2Index: 294
+    V3Index: 134
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 293
+    V1Index: 294
+    V2Index: 291
+    V3Index: 292
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 293
+    V1Index: 134
+    V2Index: 294
+    V3Index: 135
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 291
+    V1Index: 294
+    V2Index: 292
+    V3Index: 295
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 134
+    V1Index: 428
+    V2Index: 280
+    V3Index: 427
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 428
+    V1Index: 280
+    V2Index: 134
+    V3Index: 135
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 428
+    V1Index: 427
+    V2Index: 280
+    V3Index: 279
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 91
+    V1Index: 137
+    V2Index: 302
+    V3Index: 138
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 137
+    V1Index: 302
+    V2Index: 91
+    V3Index: 90
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 302
+    V1Index: 90
+    V2Index: 91
+    V3Index: 342
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 91
+    V1Index: 302
+    V2Index: 90
+    V3Index: 299
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 294
+    V1Index: 134
+    V2Index: 135
+    V3Index: 280
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 134
+    V1Index: 135
+    V2Index: 294
+    V3Index: 295
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 134
+    V1Index: 280
+    V2Index: 135
+    V3Index: 283
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 137
+    V1Index: 292
+    V2Index: 138
+    V3Index: 295
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 292
+    V1Index: 138
+    V2Index: 137
+    V3Index: 302
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 137
+    V1Index: 138
+    V2Index: 302
+    V3Index: 303
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 292
+    V1Index: 294
+    V2Index: 295
+    V3Index: 135
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 294
+    V1Index: 295
+    V2Index: 292
+    V3Index: 138
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 294
+    V1Index: 135
+    V2Index: 295
+    V3Index: 136
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 292
+    V1Index: 295
+    V2Index: 138
+    V3Index: 139
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 280
+    V1Index: 427
+    V2Index: 279
+    V3Index: 426
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 427
+    V1Index: 279
+    V2Index: 280
+    V3Index: 283
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 427
+    V1Index: 426
+    V2Index: 279
+    V3Index: 278
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 90
+    V1Index: 302
+    V2Index: 299
+    V3Index: 303
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 302
+    V1Index: 299
+    V2Index: 90
+    V3Index: 89
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 299
+    V1Index: 89
+    V2Index: 90
+    V3Index: 341
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 90
+    V1Index: 299
+    V2Index: 89
+    V3Index: 296
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 135
+    V1Index: 280
+    V2Index: 283
+    V3Index: 279
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 280
+    V1Index: 283
+    V2Index: 135
+    V3Index: 136
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 280
+    V1Index: 279
+    V2Index: 283
+    V3Index: 282
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 295
+    V1Index: 135
+    V2Index: 136
+    V3Index: 283
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 135
+    V1Index: 136
+    V2Index: 295
+    V3Index: 139
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 135
+    V1Index: 283
+    V2Index: 136
+    V3Index: 286
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 138
+    V1Index: 295
+    V2Index: 139
+    V3Index: 136
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 295
+    V1Index: 139
+    V2Index: 138
+    V3Index: 303
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 295
+    V1Index: 136
+    V2Index: 139
+    V3Index: 11
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 302
+    V1Index: 138
+    V2Index: 303
+    V3Index: 139
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 138
+    V1Index: 303
+    V2Index: 302
+    V3Index: 299
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 302
+    V1Index: 303
+    V2Index: 299
+    V3Index: 300
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 138
+    V1Index: 139
+    V2Index: 303
+    V3Index: 304
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 279
+    V1Index: 426
+    V2Index: 278
+    V3Index: 424
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 426
+    V1Index: 278
+    V2Index: 279
+    V3Index: 282
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 426
+    V1Index: 424
+    V2Index: 278
+    V3Index: 425
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 424
+    V1Index: 425
+    V2Index: 278
+    V3Index: 281
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 283
+    V1Index: 279
+    V2Index: 282
+    V3Index: 278
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 279
+    V1Index: 282
+    V2Index: 283
+    V3Index: 286
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 279
+    V1Index: 278
+    V2Index: 282
+    V3Index: 281
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 278
+    V1Index: 425
+    V2Index: 281
+    V3Index: 430
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 425
+    V1Index: 281
+    V2Index: 278
+    V3Index: 282
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 278
+    V1Index: 281
+    V2Index: 282
+    V3Index: 285
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 425
+    V1Index: 430
+    V2Index: 281
+    V3Index: 284
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 136
+    V1Index: 283
+    V2Index: 286
+    V3Index: 282
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 283
+    V1Index: 286
+    V2Index: 136
+    V3Index: 11
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 283
+    V1Index: 282
+    V2Index: 286
+    V3Index: 285
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 139
+    V1Index: 136
+    V2Index: 11
+    V3Index: 286
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 136
+    V1Index: 11
+    V2Index: 139
+    V3Index: 304
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 136
+    V1Index: 286
+    V2Index: 11
+    V3Index: 145
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 303
+    V1Index: 139
+    V2Index: 304
+    V3Index: 11
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 139
+    V1Index: 304
+    V2Index: 303
+    V3Index: 300
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 139
+    V1Index: 11
+    V2Index: 304
+    V3Index: 142
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 281
+    V1Index: 430
+    V2Index: 284
+    V3Index: 431
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 430
+    V1Index: 284
+    V2Index: 281
+    V3Index: 285
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 430
+    V1Index: 431
+    V2Index: 284
+    V3Index: 143
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 282
+    V1Index: 281
+    V2Index: 285
+    V3Index: 284
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 281
+    V1Index: 285
+    V2Index: 282
+    V3Index: 286
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 282
+    V1Index: 285
+    V2Index: 286
+    V3Index: 145
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 281
+    V1Index: 284
+    V2Index: 285
+    V3Index: 144
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 11
+    V1Index: 286
+    V2Index: 145
+    V3Index: 285
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 286
+    V1Index: 145
+    V2Index: 11
+    V3Index: 142
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 286
+    V1Index: 285
+    V2Index: 145
+    V3Index: 144
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 284
+    V1Index: 431
+    V2Index: 143
+    V3Index: 432
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 431
+    V1Index: 143
+    V2Index: 284
+    V3Index: 144
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 431
+    V1Index: 432
+    V2Index: 143
+    V3Index: 307
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 285
+    V1Index: 284
+    V2Index: 144
+    V3Index: 143
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 284
+    V1Index: 144
+    V2Index: 285
+    V3Index: 145
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 285
+    V1Index: 144
+    V2Index: 145
+    V3Index: 313
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 284
+    V1Index: 143
+    V2Index: 144
+    V3Index: 310
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 145
+    V1Index: 142
+    V2Index: 11
+    V3Index: 304
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 11
+    V1Index: 145
+    V2Index: 142
+    V3Index: 313
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 11
+    V1Index: 142
+    V2Index: 304
+    V3Index: 301
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 304
+    V1Index: 300
+    V2Index: 303
+    V3Index: 299
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 303
+    V1Index: 304
+    V2Index: 300
+    V3Index: 301
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 303
+    V1Index: 300
+    V2Index: 299
+    V3Index: 296
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 432
+    V1Index: 307
+    V2Index: 143
+    V3Index: 310
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 143
+    V1Index: 432
+    V2Index: 307
+    V3Index: 446
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 432
+    V1Index: 446
+    V2Index: 307
+    V3Index: 306
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 143
+    V1Index: 310
+    V2Index: 144
+    V3Index: 313
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 144
+    V1Index: 143
+    V2Index: 310
+    V3Index: 307
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 143
+    V1Index: 307
+    V2Index: 310
+    V3Index: 309
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 144
+    V1Index: 313
+    V2Index: 145
+    V3Index: 142
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 145
+    V1Index: 144
+    V2Index: 313
+    V3Index: 310
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 145
+    V1Index: 313
+    V2Index: 142
+    V3Index: 141
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 144
+    V1Index: 310
+    V2Index: 313
+    V3Index: 312
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 142
+    V1Index: 301
+    V2Index: 304
+    V3Index: 300
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 304
+    V1Index: 142
+    V2Index: 301
+    V3Index: 141
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 304
+    V1Index: 301
+    V2Index: 300
+    V3Index: 297
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 300
+    V1Index: 296
+    V2Index: 299
+    V3Index: 89
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 299
+    V1Index: 300
+    V2Index: 296
+    V3Index: 297
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 299
+    V1Index: 296
+    V2Index: 89
+    V3Index: 437
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 296
+    V1Index: 437
+    V2Index: 89
+    V3Index: 472
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 89
+    V1Index: 296
+    V2Index: 437
+    V3Index: 438
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 437
+    V1Index: 296
+    V2Index: 438
+    V3Index: 297
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 296
+    V1Index: 300
+    V2Index: 297
+    V3Index: 301
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 300
+    V1Index: 297
+    V2Index: 296
+    V3Index: 438
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 296
+    V1Index: 297
+    V2Index: 438
+    V3Index: 439
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 300
+    V1Index: 301
+    V2Index: 297
+    V3Index: 298
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 438
+    V1Index: 297
+    V2Index: 439
+    V3Index: 298
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 439
+    V1Index: 297
+    V2Index: 298
+    V3Index: 301
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 297
+    V1Index: 298
+    V2Index: 439
+    V3Index: 440
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 297
+    V1Index: 301
+    V2Index: 298
+    V3Index: 141
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 439
+    V1Index: 298
+    V2Index: 440
+    V3Index: 140
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 301
+    V1Index: 142
+    V2Index: 141
+    V3Index: 313
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 142
+    V1Index: 141
+    V2Index: 301
+    V3Index: 298
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 301
+    V1Index: 141
+    V2Index: 298
+    V3Index: 140
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 142
+    V1Index: 313
+    V2Index: 141
+    V3Index: 312
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 440
+    V1Index: 298
+    V2Index: 140
+    V3Index: 141
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 298
+    V1Index: 140
+    V2Index: 440
+    V3Index: 441
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 298
+    V1Index: 141
+    V2Index: 140
+    V3Index: 312
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 440
+    V1Index: 140
+    V2Index: 441
+    V3Index: 311
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 141
+    V1Index: 313
+    V2Index: 312
+    V3Index: 310
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 313
+    V1Index: 312
+    V2Index: 141
+    V3Index: 140
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 141
+    V1Index: 312
+    V2Index: 140
+    V3Index: 311
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 313
+    V1Index: 310
+    V2Index: 312
+    V3Index: 309
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 441
+    V1Index: 140
+    V2Index: 311
+    V3Index: 312
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 140
+    V1Index: 311
+    V2Index: 441
+    V3Index: 448
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 140
+    V1Index: 312
+    V2Index: 311
+    V3Index: 309
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 441
+    V1Index: 311
+    V2Index: 448
+    V3Index: 308
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 312
+    V1Index: 310
+    V2Index: 309
+    V3Index: 307
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 310
+    V1Index: 309
+    V2Index: 312
+    V3Index: 311
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 312
+    V1Index: 309
+    V2Index: 311
+    V3Index: 308
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 310
+    V1Index: 307
+    V2Index: 309
+    V3Index: 306
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 448
+    V1Index: 311
+    V2Index: 308
+    V3Index: 309
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 311
+    V1Index: 308
+    V2Index: 448
+    V3Index: 447
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 311
+    V1Index: 309
+    V2Index: 308
+    V3Index: 306
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 448
+    V1Index: 308
+    V2Index: 447
+    V3Index: 305
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 309
+    V1Index: 307
+    V2Index: 306
+    V3Index: 446
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 307
+    V1Index: 306
+    V2Index: 309
+    V3Index: 308
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 309
+    V1Index: 306
+    V2Index: 308
+    V3Index: 305
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 307
+    V1Index: 446
+    V2Index: 306
+    V3Index: 445
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 446
+    V1Index: 445
+    V2Index: 306
+    V3Index: 305
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 447
+    V1Index: 308
+    V2Index: 305
+    V3Index: 306
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 308
+    V1Index: 305
+    V2Index: 447
+    V3Index: 442
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 308
+    V1Index: 306
+    V2Index: 305
+    V3Index: 445
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 306
+    V1Index: 445
+    V2Index: 305
+    V3Index: 443
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 447
+    V1Index: 305
+    V2Index: 442
+    V3Index: 443
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 445
+    V1Index: 443
+    V2Index: 305
+    V3Index: 442
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 305
+    V1Index: 443
+    V2Index: 442
+    V3Index: 444
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 454
+    V1Index: 453
+    V2Index: 146
+    V3Index: 316
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 453
+    V1Index: 146
+    V2Index: 454
+    V3Index: 329
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 146
+    V1Index: 453
+    V2Index: 316
+    V3Index: 452
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 453
+    V1Index: 316
+    V2Index: 146
+    V3Index: 147
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 453
+    V1Index: 452
+    V2Index: 316
+    V3Index: 315
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 146
+    V1Index: 316
+    V2Index: 147
+    V3Index: 319
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 316
+    V1Index: 147
+    V2Index: 146
+    V3Index: 330
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 316
+    V1Index: 452
+    V2Index: 315
+    V3Index: 451
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 452
+    V1Index: 315
+    V2Index: 316
+    V3Index: 319
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 452
+    V1Index: 451
+    V2Index: 315
+    V3Index: 314
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 147
+    V1Index: 316
+    V2Index: 319
+    V3Index: 315
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 316
+    V1Index: 319
+    V2Index: 147
+    V3Index: 148
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 316
+    V1Index: 315
+    V2Index: 319
+    V3Index: 318
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 147
+    V1Index: 319
+    V2Index: 148
+    V3Index: 322
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 319
+    V1Index: 148
+    V2Index: 147
+    V3Index: 331
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 315
+    V1Index: 451
+    V2Index: 314
+    V3Index: 449
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 451
+    V1Index: 314
+    V2Index: 315
+    V3Index: 318
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 451
+    V1Index: 449
+    V2Index: 314
+    V3Index: 450
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 449
+    V1Index: 450
+    V2Index: 314
+    V3Index: 317
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 319
+    V1Index: 315
+    V2Index: 318
+    V3Index: 314
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 315
+    V1Index: 318
+    V2Index: 319
+    V3Index: 322
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 315
+    V1Index: 314
+    V2Index: 318
+    V3Index: 317
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 148
+    V1Index: 319
+    V2Index: 322
+    V3Index: 318
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 319
+    V1Index: 322
+    V2Index: 148
+    V3Index: 12
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 319
+    V1Index: 318
+    V2Index: 322
+    V3Index: 321
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 148
+    V1Index: 322
+    V2Index: 12
+    V3Index: 157
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 322
+    V1Index: 12
+    V2Index: 148
+    V3Index: 151
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 314
+    V1Index: 450
+    V2Index: 317
+    V3Index: 455
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 450
+    V1Index: 317
+    V2Index: 314
+    V3Index: 318
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 314
+    V1Index: 317
+    V2Index: 318
+    V3Index: 321
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 450
+    V1Index: 455
+    V2Index: 317
+    V3Index: 320
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 322
+    V1Index: 318
+    V2Index: 321
+    V3Index: 317
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 318
+    V1Index: 321
+    V2Index: 322
+    V3Index: 157
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 318
+    V1Index: 317
+    V2Index: 321
+    V3Index: 320
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 12
+    V1Index: 322
+    V2Index: 157
+    V3Index: 321
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 322
+    V1Index: 157
+    V2Index: 12
+    V3Index: 482
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 322
+    V1Index: 321
+    V2Index: 157
+    V3Index: 156
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 157
+    V1Index: 482
+    V2Index: 12
+    V3Index: 340
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 12
+    V1Index: 157
+    V2Index: 482
+    V3Index: 349
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 317
+    V1Index: 455
+    V2Index: 320
+    V3Index: 456
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 455
+    V1Index: 320
+    V2Index: 317
+    V3Index: 321
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 317
+    V1Index: 320
+    V2Index: 321
+    V3Index: 156
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 455
+    V1Index: 456
+    V2Index: 320
+    V3Index: 155
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 482
+    V1Index: 157
+    V2Index: 349
+    V3Index: 156
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 157
+    V1Index: 349
+    V2Index: 482
+    V3Index: 481
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 349
+    V1Index: 481
+    V2Index: 482
+    V3Index: 337
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 482
+    V1Index: 349
+    V2Index: 481
+    V3Index: 348
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 157
+    V1Index: 321
+    V2Index: 156
+    V3Index: 320
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 321
+    V1Index: 156
+    V2Index: 157
+    V3Index: 349
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 321
+    V1Index: 320
+    V2Index: 156
+    V3Index: 155
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 157
+    V1Index: 156
+    V2Index: 349
+    V3Index: 346
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 320
+    V1Index: 456
+    V2Index: 155
+    V3Index: 457
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 456
+    V1Index: 155
+    V2Index: 320
+    V3Index: 156
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 320
+    V1Index: 155
+    V2Index: 156
+    V3Index: 346
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 456
+    V1Index: 457
+    V2Index: 155
+    V3Index: 343
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 481
+    V1Index: 349
+    V2Index: 348
+    V3Index: 346
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 349
+    V1Index: 348
+    V2Index: 481
+    V3Index: 480
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 348
+    V1Index: 480
+    V2Index: 481
+    V3Index: 334
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 481
+    V1Index: 348
+    V2Index: 480
+    V3Index: 347
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 349
+    V1Index: 156
+    V2Index: 346
+    V3Index: 155
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 156
+    V1Index: 346
+    V2Index: 349
+    V3Index: 348
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 156
+    V1Index: 155
+    V2Index: 346
+    V3Index: 343
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 349
+    V1Index: 346
+    V2Index: 348
+    V3Index: 345
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 457
+    V1Index: 343
+    V2Index: 155
+    V3Index: 346
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 155
+    V1Index: 457
+    V2Index: 343
+    V3Index: 476
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 155
+    V1Index: 343
+    V2Index: 346
+    V3Index: 345
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 457
+    V1Index: 476
+    V2Index: 343
+    V3Index: 342
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 480
+    V1Index: 348
+    V2Index: 347
+    V3Index: 345
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 348
+    V1Index: 347
+    V2Index: 480
+    V3Index: 479
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 347
+    V1Index: 479
+    V2Index: 480
+    V3Index: 470
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 480
+    V1Index: 347
+    V2Index: 479
+    V3Index: 478
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 479
+    V1Index: 347
+    V2Index: 478
+    V3Index: 344
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 348
+    V1Index: 346
+    V2Index: 345
+    V3Index: 343
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 346
+    V1Index: 345
+    V2Index: 348
+    V3Index: 347
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 346
+    V1Index: 343
+    V2Index: 345
+    V3Index: 342
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 348
+    V1Index: 345
+    V2Index: 347
+    V3Index: 344
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 476
+    V1Index: 342
+    V2Index: 343
+    V3Index: 345
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 343
+    V1Index: 476
+    V2Index: 342
+    V3Index: 475
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 343
+    V1Index: 342
+    V2Index: 345
+    V3Index: 344
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 476
+    V1Index: 475
+    V2Index: 342
+    V3Index: 341
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 478
+    V1Index: 347
+    V2Index: 344
+    V3Index: 345
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 347
+    V1Index: 344
+    V2Index: 478
+    V3Index: 477
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 347
+    V1Index: 345
+    V2Index: 344
+    V3Index: 342
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 345
+    V1Index: 342
+    V2Index: 344
+    V3Index: 341
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 478
+    V1Index: 344
+    V2Index: 477
+    V3Index: 341
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 475
+    V1Index: 341
+    V2Index: 342
+    V3Index: 344
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 342
+    V1Index: 475
+    V2Index: 341
+    V3Index: 473
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 342
+    V1Index: 341
+    V2Index: 344
+    V3Index: 477
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 344
+    V1Index: 341
+    V2Index: 477
+    V3Index: 472
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 475
+    V1Index: 473
+    V2Index: 341
+    V3Index: 472
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 477
+    V1Index: 341
+    V2Index: 472
+    V3Index: 473
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 341
+    V1Index: 473
+    V2Index: 472
+    V3Index: 474
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 459
+    V1Index: 458
+    V2Index: 92
+    V3Index: 323
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 458
+    V1Index: 92
+    V2Index: 459
+    V3Index: 350
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 92
+    V1Index: 458
+    V2Index: 323
+    V3Index: 460
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 458
+    V1Index: 323
+    V2Index: 92
+    V3Index: 93
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 458
+    V1Index: 460
+    V2Index: 323
+    V3Index: 326
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 92
+    V1Index: 323
+    V2Index: 93
+    V3Index: 324
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 323
+    V1Index: 93
+    V2Index: 92
+    V3Index: 353
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 323
+    V1Index: 460
+    V2Index: 326
+    V3Index: 461
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 460
+    V1Index: 326
+    V2Index: 323
+    V3Index: 324
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 460
+    V1Index: 461
+    V2Index: 326
+    V3Index: 329
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 93
+    V1Index: 323
+    V2Index: 324
+    V3Index: 326
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 323
+    V1Index: 324
+    V2Index: 93
+    V3Index: 94
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 323
+    V1Index: 326
+    V2Index: 324
+    V3Index: 327
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 93
+    V1Index: 324
+    V2Index: 94
+    V3Index: 325
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 324
+    V1Index: 94
+    V2Index: 93
+    V3Index: 356
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 326
+    V1Index: 461
+    V2Index: 329
+    V3Index: 462
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 461
+    V1Index: 329
+    V2Index: 326
+    V3Index: 327
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 461
+    V1Index: 462
+    V2Index: 329
+    V3Index: 463
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 462
+    V1Index: 463
+    V2Index: 329
+    V3Index: 330
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 94
+    V1Index: 324
+    V2Index: 325
+    V3Index: 327
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 324
+    V1Index: 325
+    V2Index: 94
+    V3Index: 25
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 94
+    V1Index: 325
+    V2Index: 25
+    V3Index: 149
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 325
+    V1Index: 25
+    V2Index: 94
+    V3Index: 167
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 324
+    V1Index: 326
+    V2Index: 327
+    V3Index: 329
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 326
+    V1Index: 327
+    V2Index: 324
+    V3Index: 325
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 326
+    V1Index: 329
+    V2Index: 327
+    V3Index: 330
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 324
+    V1Index: 327
+    V2Index: 325
+    V3Index: 328
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 329
+    V1Index: 463
+    V2Index: 330
+    V3Index: 464
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 463
+    V1Index: 330
+    V2Index: 329
+    V3Index: 327
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 329
+    V1Index: 330
+    V2Index: 327
+    V3Index: 328
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 463
+    V1Index: 464
+    V2Index: 330
+    V3Index: 331
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 25
+    V1Index: 325
+    V2Index: 149
+    V3Index: 328
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 325
+    V1Index: 149
+    V2Index: 25
+    V3Index: 97
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 149
+    V1Index: 97
+    V2Index: 25
+    V3Index: 379
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 25
+    V1Index: 149
+    V2Index: 97
+    V3Index: 338
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 325
+    V1Index: 327
+    V2Index: 328
+    V3Index: 330
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 327
+    V1Index: 328
+    V2Index: 325
+    V3Index: 149
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 327
+    V1Index: 330
+    V2Index: 328
+    V3Index: 331
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 325
+    V1Index: 328
+    V2Index: 149
+    V3Index: 150
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 330
+    V1Index: 464
+    V2Index: 331
+    V3Index: 465
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 464
+    V1Index: 331
+    V2Index: 330
+    V3Index: 328
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 330
+    V1Index: 331
+    V2Index: 328
+    V3Index: 150
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 464
+    V1Index: 465
+    V2Index: 331
+    V3Index: 151
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 97
+    V1Index: 149
+    V2Index: 338
+    V3Index: 150
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 149
+    V1Index: 338
+    V2Index: 97
+    V3Index: 96
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 338
+    V1Index: 96
+    V2Index: 97
+    V3Index: 378
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 97
+    V1Index: 338
+    V2Index: 96
+    V3Index: 335
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 149
+    V1Index: 328
+    V2Index: 150
+    V3Index: 331
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 328
+    V1Index: 150
+    V2Index: 149
+    V3Index: 338
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 328
+    V1Index: 331
+    V2Index: 150
+    V3Index: 151
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 149
+    V1Index: 150
+    V2Index: 338
+    V3Index: 339
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 331
+    V1Index: 465
+    V2Index: 151
+    V3Index: 466
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 465
+    V1Index: 151
+    V2Index: 331
+    V3Index: 150
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 331
+    V1Index: 151
+    V2Index: 150
+    V3Index: 339
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 465
+    V1Index: 466
+    V2Index: 151
+    V3Index: 340
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 96
+    V1Index: 338
+    V2Index: 335
+    V3Index: 339
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 338
+    V1Index: 335
+    V2Index: 96
+    V3Index: 95
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 335
+    V1Index: 95
+    V2Index: 96
+    V3Index: 377
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 96
+    V1Index: 335
+    V2Index: 95
+    V3Index: 332
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 338
+    V1Index: 150
+    V2Index: 339
+    V3Index: 151
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 150
+    V1Index: 339
+    V2Index: 338
+    V3Index: 335
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 150
+    V1Index: 151
+    V2Index: 339
+    V3Index: 340
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 338
+    V1Index: 339
+    V2Index: 335
+    V3Index: 336
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 466
+    V1Index: 340
+    V2Index: 151
+    V3Index: 339
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 151
+    V1Index: 466
+    V2Index: 340
+    V3Index: 154
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 151
+    V1Index: 340
+    V2Index: 339
+    V3Index: 336
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 466
+    V1Index: 154
+    V2Index: 340
+    V3Index: 337
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 95
+    V1Index: 335
+    V2Index: 332
+    V3Index: 336
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 335
+    V1Index: 332
+    V2Index: 95
+    V3Index: 467
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 332
+    V1Index: 467
+    V2Index: 95
+    V3Index: 508
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 95
+    V1Index: 332
+    V2Index: 467
+    V3Index: 468
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 467
+    V1Index: 332
+    V2Index: 468
+    V3Index: 333
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 335
+    V1Index: 339
+    V2Index: 336
+    V3Index: 340
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 339
+    V1Index: 336
+    V2Index: 335
+    V3Index: 332
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 339
+    V1Index: 340
+    V2Index: 336
+    V3Index: 337
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 335
+    V1Index: 336
+    V2Index: 332
+    V3Index: 333
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 154
+    V1Index: 337
+    V2Index: 340
+    V3Index: 336
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 340
+    V1Index: 154
+    V2Index: 337
+    V3Index: 153
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 340
+    V1Index: 337
+    V2Index: 336
+    V3Index: 333
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 154
+    V1Index: 153
+    V2Index: 337
+    V3Index: 334
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 468
+    V1Index: 332
+    V2Index: 333
+    V3Index: 336
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 332
+    V1Index: 333
+    V2Index: 468
+    V3Index: 469
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 332
+    V1Index: 336
+    V2Index: 333
+    V3Index: 337
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 336
+    V1Index: 337
+    V2Index: 333
+    V3Index: 334
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 468
+    V1Index: 333
+    V2Index: 469
+    V3Index: 334
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 153
+    V1Index: 334
+    V2Index: 337
+    V3Index: 333
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 337
+    V1Index: 153
+    V2Index: 334
+    V3Index: 152
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 337
+    V1Index: 334
+    V2Index: 333
+    V3Index: 469
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 333
+    V1Index: 334
+    V2Index: 469
+    V3Index: 470
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 153
+    V1Index: 152
+    V2Index: 334
+    V3Index: 470
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 469
+    V1Index: 334
+    V2Index: 470
+    V3Index: 152
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 334
+    V1Index: 152
+    V2Index: 470
+    V3Index: 471
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 494
+    V1Index: 492
+    V2Index: 493
+    V3Index: 359
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 493
+    V1Index: 492
+    V2Index: 359
+    V3Index: 498
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 492
+    V1Index: 359
+    V2Index: 493
+    V3Index: 495
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 492
+    V1Index: 498
+    V2Index: 359
+    V3Index: 362
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 493
+    V1Index: 359
+    V2Index: 495
+    V3Index: 360
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 359
+    V1Index: 498
+    V2Index: 362
+    V3Index: 499
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 498
+    V1Index: 362
+    V2Index: 359
+    V3Index: 360
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 498
+    V1Index: 499
+    V2Index: 362
+    V3Index: 365
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 495
+    V1Index: 359
+    V2Index: 360
+    V3Index: 362
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 359
+    V1Index: 360
+    V2Index: 495
+    V3Index: 496
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 359
+    V1Index: 362
+    V2Index: 360
+    V3Index: 363
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 495
+    V1Index: 360
+    V2Index: 496
+    V3Index: 361
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 362
+    V1Index: 499
+    V2Index: 365
+    V3Index: 488
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 499
+    V1Index: 365
+    V2Index: 362
+    V3Index: 363
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 499
+    V1Index: 488
+    V2Index: 365
+    V3Index: 158
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 496
+    V1Index: 360
+    V2Index: 361
+    V3Index: 363
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 360
+    V1Index: 361
+    V2Index: 496
+    V3Index: 497
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 496
+    V1Index: 361
+    V2Index: 497
+    V3Index: 161
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 360
+    V1Index: 362
+    V2Index: 363
+    V3Index: 365
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 362
+    V1Index: 363
+    V2Index: 360
+    V3Index: 361
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 362
+    V1Index: 365
+    V2Index: 363
+    V3Index: 366
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 360
+    V1Index: 363
+    V2Index: 361
+    V3Index: 364
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 365
+    V1Index: 488
+    V2Index: 158
+    V3Index: 487
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 488
+    V1Index: 158
+    V2Index: 365
+    V3Index: 366
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 488
+    V1Index: 487
+    V2Index: 158
+    V3Index: 352
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 497
+    V1Index: 361
+    V2Index: 161
+    V3Index: 364
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 361
+    V1Index: 161
+    V2Index: 497
+    V3Index: 507
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 497
+    V1Index: 161
+    V2Index: 507
+    V3Index: 374
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 361
+    V1Index: 363
+    V2Index: 364
+    V3Index: 366
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 363
+    V1Index: 364
+    V2Index: 361
+    V3Index: 161
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 361
+    V1Index: 364
+    V2Index: 161
+    V3Index: 162
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 363
+    V1Index: 365
+    V2Index: 366
+    V3Index: 158
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 365
+    V1Index: 366
+    V2Index: 363
+    V3Index: 364
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 365
+    V1Index: 158
+    V2Index: 366
+    V3Index: 159
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 363
+    V1Index: 366
+    V2Index: 364
+    V3Index: 367
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 158
+    V1Index: 487
+    V2Index: 352
+    V3Index: 486
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 487
+    V1Index: 352
+    V2Index: 158
+    V3Index: 159
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 487
+    V1Index: 486
+    V2Index: 352
+    V3Index: 351
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 507
+    V1Index: 161
+    V2Index: 374
+    V3Index: 162
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 161
+    V1Index: 374
+    V2Index: 507
+    V3Index: 506
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 507
+    V1Index: 374
+    V2Index: 506
+    V3Index: 371
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 366
+    V1Index: 158
+    V2Index: 159
+    V3Index: 352
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 158
+    V1Index: 159
+    V2Index: 366
+    V3Index: 367
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 158
+    V1Index: 352
+    V2Index: 159
+    V3Index: 355
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 161
+    V1Index: 364
+    V2Index: 162
+    V3Index: 367
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 364
+    V1Index: 162
+    V2Index: 161
+    V3Index: 374
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 161
+    V1Index: 162
+    V2Index: 374
+    V3Index: 375
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 364
+    V1Index: 366
+    V2Index: 367
+    V3Index: 159
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 366
+    V1Index: 367
+    V2Index: 364
+    V3Index: 162
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 366
+    V1Index: 159
+    V2Index: 367
+    V3Index: 160
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 364
+    V1Index: 367
+    V2Index: 162
+    V3Index: 163
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 352
+    V1Index: 486
+    V2Index: 351
+    V3Index: 485
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 486
+    V1Index: 351
+    V2Index: 352
+    V3Index: 355
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 486
+    V1Index: 485
+    V2Index: 351
+    V3Index: 350
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 506
+    V1Index: 374
+    V2Index: 371
+    V3Index: 375
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 374
+    V1Index: 371
+    V2Index: 506
+    V3Index: 501
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 506
+    V1Index: 371
+    V2Index: 501
+    V3Index: 368
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 159
+    V1Index: 352
+    V2Index: 355
+    V3Index: 351
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 352
+    V1Index: 355
+    V2Index: 159
+    V3Index: 160
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 352
+    V1Index: 351
+    V2Index: 355
+    V3Index: 354
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 367
+    V1Index: 159
+    V2Index: 160
+    V3Index: 355
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 159
+    V1Index: 160
+    V2Index: 367
+    V3Index: 163
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 159
+    V1Index: 355
+    V2Index: 160
+    V3Index: 358
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 162
+    V1Index: 367
+    V2Index: 163
+    V3Index: 160
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 367
+    V1Index: 163
+    V2Index: 162
+    V3Index: 375
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 367
+    V1Index: 160
+    V2Index: 163
+    V3Index: 13
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 374
+    V1Index: 162
+    V2Index: 375
+    V3Index: 163
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 162
+    V1Index: 375
+    V2Index: 374
+    V3Index: 371
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 374
+    V1Index: 375
+    V2Index: 371
+    V3Index: 372
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 162
+    V1Index: 163
+    V2Index: 375
+    V3Index: 376
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 351
+    V1Index: 485
+    V2Index: 350
+    V3Index: 483
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 485
+    V1Index: 350
+    V2Index: 351
+    V3Index: 354
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 485
+    V1Index: 483
+    V2Index: 350
+    V3Index: 484
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 483
+    V1Index: 484
+    V2Index: 350
+    V3Index: 353
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 355
+    V1Index: 351
+    V2Index: 354
+    V3Index: 350
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 351
+    V1Index: 354
+    V2Index: 355
+    V3Index: 358
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 351
+    V1Index: 350
+    V2Index: 354
+    V3Index: 353
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 350
+    V1Index: 484
+    V2Index: 353
+    V3Index: 489
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 484
+    V1Index: 353
+    V2Index: 350
+    V3Index: 354
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 350
+    V1Index: 353
+    V2Index: 354
+    V3Index: 357
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 484
+    V1Index: 489
+    V2Index: 353
+    V3Index: 356
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 160
+    V1Index: 355
+    V2Index: 358
+    V3Index: 354
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 355
+    V1Index: 358
+    V2Index: 160
+    V3Index: 13
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 355
+    V1Index: 354
+    V2Index: 358
+    V3Index: 357
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 163
+    V1Index: 160
+    V2Index: 13
+    V3Index: 358
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 160
+    V1Index: 13
+    V2Index: 163
+    V3Index: 376
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 160
+    V1Index: 358
+    V2Index: 13
+    V3Index: 169
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 375
+    V1Index: 163
+    V2Index: 376
+    V3Index: 13
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 163
+    V1Index: 376
+    V2Index: 375
+    V3Index: 372
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 163
+    V1Index: 13
+    V2Index: 376
+    V3Index: 166
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 353
+    V1Index: 489
+    V2Index: 356
+    V3Index: 490
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 489
+    V1Index: 356
+    V2Index: 353
+    V3Index: 357
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 489
+    V1Index: 490
+    V2Index: 356
+    V3Index: 167
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 354
+    V1Index: 353
+    V2Index: 357
+    V3Index: 356
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 353
+    V1Index: 357
+    V2Index: 354
+    V3Index: 358
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 354
+    V1Index: 357
+    V2Index: 358
+    V3Index: 169
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 353
+    V1Index: 356
+    V2Index: 357
+    V3Index: 168
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 13
+    V1Index: 358
+    V2Index: 169
+    V3Index: 357
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 358
+    V1Index: 169
+    V2Index: 13
+    V3Index: 166
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 358
+    V1Index: 357
+    V2Index: 169
+    V3Index: 168
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 356
+    V1Index: 490
+    V2Index: 167
+    V3Index: 491
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 490
+    V1Index: 167
+    V2Index: 356
+    V3Index: 168
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 490
+    V1Index: 491
+    V2Index: 167
+    V3Index: 379
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 357
+    V1Index: 356
+    V2Index: 168
+    V3Index: 167
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 356
+    V1Index: 168
+    V2Index: 357
+    V3Index: 169
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 357
+    V1Index: 168
+    V2Index: 169
+    V3Index: 385
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 356
+    V1Index: 167
+    V2Index: 168
+    V3Index: 382
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 169
+    V1Index: 166
+    V2Index: 13
+    V3Index: 376
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 13
+    V1Index: 169
+    V2Index: 166
+    V3Index: 385
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 13
+    V1Index: 166
+    V2Index: 376
+    V3Index: 373
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 376
+    V1Index: 372
+    V2Index: 375
+    V3Index: 371
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 375
+    V1Index: 376
+    V2Index: 372
+    V3Index: 373
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 375
+    V1Index: 372
+    V2Index: 371
+    V3Index: 368
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 491
+    V1Index: 379
+    V2Index: 167
+    V3Index: 382
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 167
+    V1Index: 491
+    V2Index: 379
+    V3Index: 512
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 491
+    V1Index: 512
+    V2Index: 379
+    V3Index: 378
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 167
+    V1Index: 382
+    V2Index: 168
+    V3Index: 385
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 168
+    V1Index: 167
+    V2Index: 382
+    V3Index: 379
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 167
+    V1Index: 379
+    V2Index: 382
+    V3Index: 381
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 168
+    V1Index: 385
+    V2Index: 169
+    V3Index: 166
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 169
+    V1Index: 168
+    V2Index: 385
+    V3Index: 382
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 169
+    V1Index: 385
+    V2Index: 166
+    V3Index: 165
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 168
+    V1Index: 382
+    V2Index: 385
+    V3Index: 384
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 166
+    V1Index: 373
+    V2Index: 376
+    V3Index: 372
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 376
+    V1Index: 166
+    V2Index: 373
+    V3Index: 165
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 376
+    V1Index: 373
+    V2Index: 372
+    V3Index: 369
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 372
+    V1Index: 368
+    V2Index: 371
+    V3Index: 501
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 371
+    V1Index: 372
+    V2Index: 368
+    V3Index: 369
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 371
+    V1Index: 368
+    V2Index: 501
+    V3Index: 500
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 501
+    V1Index: 368
+    V2Index: 500
+    V3Index: 502
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 500
+    V1Index: 368
+    V2Index: 502
+    V3Index: 369
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 368
+    V1Index: 372
+    V2Index: 369
+    V3Index: 373
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 372
+    V1Index: 369
+    V2Index: 368
+    V3Index: 502
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 368
+    V1Index: 369
+    V2Index: 502
+    V3Index: 503
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 372
+    V1Index: 373
+    V2Index: 369
+    V3Index: 370
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 502
+    V1Index: 369
+    V2Index: 503
+    V3Index: 370
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 503
+    V1Index: 369
+    V2Index: 370
+    V3Index: 373
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 369
+    V1Index: 370
+    V2Index: 503
+    V3Index: 504
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 369
+    V1Index: 373
+    V2Index: 370
+    V3Index: 165
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 503
+    V1Index: 370
+    V2Index: 504
+    V3Index: 164
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 373
+    V1Index: 166
+    V2Index: 165
+    V3Index: 385
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 166
+    V1Index: 165
+    V2Index: 373
+    V3Index: 370
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 373
+    V1Index: 165
+    V2Index: 370
+    V3Index: 164
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 166
+    V1Index: 385
+    V2Index: 165
+    V3Index: 384
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 504
+    V1Index: 370
+    V2Index: 164
+    V3Index: 165
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 370
+    V1Index: 164
+    V2Index: 504
+    V3Index: 505
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 370
+    V1Index: 165
+    V2Index: 164
+    V3Index: 384
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 504
+    V1Index: 164
+    V2Index: 505
+    V3Index: 383
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 165
+    V1Index: 385
+    V2Index: 384
+    V3Index: 382
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 385
+    V1Index: 384
+    V2Index: 165
+    V3Index: 164
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 165
+    V1Index: 384
+    V2Index: 164
+    V3Index: 383
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 385
+    V1Index: 382
+    V2Index: 384
+    V3Index: 381
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 505
+    V1Index: 164
+    V2Index: 383
+    V3Index: 384
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 164
+    V1Index: 383
+    V2Index: 505
+    V3Index: 514
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 164
+    V1Index: 384
+    V2Index: 383
+    V3Index: 381
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 505
+    V1Index: 383
+    V2Index: 514
+    V3Index: 380
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 384
+    V1Index: 382
+    V2Index: 381
+    V3Index: 379
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 382
+    V1Index: 381
+    V2Index: 384
+    V3Index: 383
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 384
+    V1Index: 381
+    V2Index: 383
+    V3Index: 380
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 382
+    V1Index: 379
+    V2Index: 381
+    V3Index: 378
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 514
+    V1Index: 383
+    V2Index: 380
+    V3Index: 381
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 383
+    V1Index: 380
+    V2Index: 514
+    V3Index: 513
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 383
+    V1Index: 381
+    V2Index: 380
+    V3Index: 378
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 514
+    V1Index: 380
+    V2Index: 513
+    V3Index: 377
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 381
+    V1Index: 379
+    V2Index: 378
+    V3Index: 512
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 379
+    V1Index: 378
+    V2Index: 381
+    V3Index: 380
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 381
+    V1Index: 378
+    V2Index: 380
+    V3Index: 377
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 379
+    V1Index: 512
+    V2Index: 378
+    V3Index: 511
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 512
+    V1Index: 511
+    V2Index: 378
+    V3Index: 377
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 513
+    V1Index: 380
+    V2Index: 377
+    V3Index: 378
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 380
+    V1Index: 377
+    V2Index: 513
+    V3Index: 508
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 380
+    V1Index: 378
+    V2Index: 377
+    V3Index: 511
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 378
+    V1Index: 511
+    V2Index: 377
+    V3Index: 509
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 513
+    V1Index: 377
+    V2Index: 508
+    V3Index: 509
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 511
+    V1Index: 509
+    V2Index: 377
+    V3Index: 508
+  - SharedTriCount: 2
+    EdgeBaseWidth: 1
+    V0Index: 377
+    V1Index: 509
+    V2Index: 508
+    V3Index: 510
